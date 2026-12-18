@@ -7,16 +7,14 @@ import {
   QuadraticParabolaWidget,
   RayOpticsBenchWidget,
 } from "@scholara-x/sim-engine";
+import { getModuleAssets } from "@/lib/module-assets";
 import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
-  const showParabola =
-    module.id === "math-ch04-quadratic-equations" ||
-    module.id === "math-ch02-polynomials";
-  const showRayOptics =
-    module.id === "sci-ch09-light-reflection-refraction" ||
-    module.id === "sci-ch10-human-eye";
+  const assets = getModuleAssets(module.id, module.subject);
+  const showParabola = assets?.lab_key === "quadratic-parabola-explorer";
+  const showRayOptics = assets?.lab_key === "ray-optics-bench";
 
   return (
     <div className="space-y-6">
@@ -62,39 +60,16 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
       )}
 
       {/* Live Poll & Mistake Mirror */}
-      <LiveMistakeMirror
-        question={
-          showParabola
-            ? "Quick Poll: If b² − 4ac < 0, how many times does the parabola cut the x-axis?"
-            : showRayOptics
-              ? "Quick Poll: For a concave mirror, if object is at C (u = 2f), what is the magnification m?"
-              : `Quick Poll: ${module.questions[0]?.prompt ?? module.title}`
-        }
-        options={
-          showParabola
-            ? [
-                { label: "0 times (no real roots)", isCorrect: true },
-                { label: "2 times", isCorrect: false, misconceptionTag: "concept_gap" },
-                { label: "1 time", isCorrect: false, misconceptionTag: "sign_error" },
-              ]
-            : showRayOptics
-              ? [
-                  { label: "m = −1 (same size, inverted)", isCorrect: true },
-                  { label: "m = +1 (same size, erect)", isCorrect: false, misconceptionTag: "sign_error" },
-                  { label: "m = −2 (magnified)", isCorrect: false, misconceptionTag: "concept_gap" },
-                ]
-              : (module.questions[0]?.options ?? ["Option A", "Option B"]).map(
-                  (opt) => ({
-                    label: opt,
-                    isCorrect: opt === String(module.questions[0]?.correctAnswer),
-                    misconceptionTag:
-                      opt === String(module.questions[0]?.correctAnswer)
-                        ? undefined
-                        : module.questions[0]?.misconceptionTag ?? "concept_gap",
-                  })
-                )
-        }
-      />
+      {assets?.poll ? (
+        <LiveMistakeMirror
+          question={assets.poll.question}
+          options={assets.poll.options}
+        />
+      ) : (
+        <section className="rounded-2xl border border-white/10 bg-slate-900/70 p-4 text-xs text-slate-400">
+          No live poll attached to this chapter yet.
+        </section>
+      )}
 
       {/* Integrated Assignment & CBSE Step-Marking Rubric */}
       <AssignmentRubricView questions={module.questions} />
