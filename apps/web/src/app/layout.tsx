@@ -63,6 +63,18 @@ export default function RootLayout({
                 Squad
               </Link>
               <Link
+                href="/dashboard"
+                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+              >
+                Dashboard
+              </Link>
+              <Link
+                href="/login"
+                className="rounded-lg border border-white/15 px-2.5 py-1 text-slate-200 hover:bg-white/10"
+              >
+                Login
+              </Link>
+              <Link
                 href="/demo"
                 className="rounded-lg bg-fuchsia-500/20 px-2.5 py-1 text-fuchsia-300 ring-1 ring-fuchsia-400/30 hover:bg-fuchsia-500/30"
               >
