@@ -42,22 +42,28 @@ export default function RootLayout({
             </Link>
             <nav className="flex items-center gap-3 text-xs font-semibold text-slate-600 sm:gap-5 sm:text-sm">
               <Link
-                href="/modules/math-ch04-quadratic-equations"
+                href="/squad"
                 className="rounded-lg px-2 py-1 hover:bg-indigo-50 hover:text-indigo-700"
               >
-                Maths
+                Squad
               </Link>
               <Link
-                href="/modules/sci-ch09-light-reflection-refraction"
+                href="/scheduler"
                 className="rounded-lg px-2 py-1 hover:bg-cyan-50 hover:text-cyan-700"
               >
-                Science
+                Mocks
+              </Link>
+              <Link
+                href="/profile"
+                className="rounded-lg px-2 py-1 hover:bg-violet-50 hover:text-violet-700"
+              >
+                Profile
               </Link>
               <Link
                 href="/digest"
                 className="rounded-lg px-2 py-1 hover:bg-slate-100 hover:text-slate-900"
               >
-                Parent Digest
+                Digest
               </Link>
             </nav>
           </div>
@@ -68,17 +74,17 @@ export default function RootLayout({
             <span>🏠</span>
             <span>Hub</span>
           </Link>
-          <Link href="/modules/math-ch04-quadratic-equations" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
-            <span>🧪</span>
-            <span>Labs</span>
+          <Link href="/squad" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+            <span>🏆</span>
+            <span>Squad</span>
           </Link>
-          <Link href="/exam/math-ch04-quadratic-equations" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+          <Link href="/scheduler" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+            <span>📅</span>
+            <span>Mocks</span>
+          </Link>
+          <Link href="/profile" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
             <span>⚡</span>
-            <span>Quiz</span>
-          </Link>
-          <Link href="/digest" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
-            <span>📊</span>
-            <span>Digest</span>
+            <span>Profile</span>
           </Link>
         </nav>
       </body>
