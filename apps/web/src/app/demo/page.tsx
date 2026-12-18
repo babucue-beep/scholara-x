@@ -46,6 +46,24 @@ const DEMO_STOPS = [
     caption:
       "Parents receive a clean 1-page A4 PDF and one-click WhatsApp summary with accuracy, error taxonomy, and revision priorities.",
   },
+  {
+    title: "8. Co-Lab Storefront (₹99–₹349 Sachet Drops)",
+    route: "/colab",
+    caption:
+      "Students can also unlock bite-sized 45-minute CBSE chapter drops via zero-password UPI checkout with 2-for-1 classmate splits.",
+  },
+  {
+    title: "9. Co-Lab Sprint Runner & 4-Step CBSE Rubric",
+    route: "/colab/sprint/math-041-quadratic-drop",
+    caption:
+      "Inside a Co-Lab sprint, students check off Given, Formula, Substitution, and Unit steps and queue sign_error traps for 72h retry.",
+  },
+  {
+    title: "10. Co-Lab Debrief & WhatsApp Split Share",
+    route: "/colab/sprint/math-041-quadratic-drop/debrief",
+    caption:
+      "The Debrief Sheet shows marks recovered vs. leaked, ranked error tags, a WhatsApp 2-for-1 split link, and an invite to Scholara X.",
+  },
 ];
 
 export default function DemoWalkthroughPage() {
