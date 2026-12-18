@@ -113,6 +113,67 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Overall Scholara X Performance Meter + Current Enrols (Green / Orange / Red) */}
+      <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-lg">
+          <div className="flex items-center justify-between gap-2">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-400">
+                All-Time Cohort Meter
+              </span>
+              <h2 className="text-lg font-extrabold text-white">
+                Overall Scholara X Performance
+              </h2>
+            </div>
+            <span className="rounded-full bg-emerald-500/20 px-3 py-1 font-mono text-sm font-extrabold text-emerald-300 ring-1 ring-emerald-400/30">
+              81.4%
+            </span>
+          </div>
+          <div className="mt-3 h-3 w-full overflow-hidden rounded-full bg-slate-800">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-500"
+              style={{ width: "81.4%" }}
+            />
+          </div>
+          <p className="mt-2 text-xs text-slate-400">
+            Cumulative accuracy across 1,420+ solved questions since batch launch.
+          </p>
+        </div>
+
+        <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-lg">
+          <div className="flex items-center justify-between gap-2">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400">
+                Current Enrols (25 Pupils)
+              </span>
+              <h2 className="text-lg font-extrabold text-white">
+                Pupil Academic Status
+              </h2>
+            </div>
+            <Link
+              href="/dashboard"
+              className="text-xs font-bold text-indigo-400 hover:underline"
+            >
+              Details →
+            </Link>
+          </div>
+          <div className="mt-3 grid grid-cols-3 gap-2.5">
+            <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-3 text-center">
+              <p className="font-mono text-xl font-extrabold text-emerald-400">18</p>
+              <p className="text-[11px] font-bold text-emerald-200">On Track (≥75%)</p>
+            </div>
+            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-3 text-center">
+              <p className="font-mono text-xl font-extrabold text-amber-400">5</p>
+              <p className="text-[11px] font-bold text-amber-200">Catch-Up (50–74%)</p>
+            </div>
+            <div className="rounded-2xl border border-rose-500/30 bg-rose-500/10 p-3 text-center">
+              <p className="font-mono text-xl font-extrabold text-rose-400">2</p>
+              <p className="text-[11px] font-bold text-rose-200">At Risk (&lt;50%)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Bento Grid of Subjects */}
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {modules.map((mod, idx) => {
