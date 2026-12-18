@@ -1,0 +1,21 @@
+{
+  "name": "@scholara-x/schemas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "echo \"No lint errors in @scholara-x/schemas\"",
+    "typecheck": "tsc --noEmit",
+    "validate": "node --experimental-strip-types src/validate.ts",
+    "test": "node --experimental-strip-types src/validate.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}

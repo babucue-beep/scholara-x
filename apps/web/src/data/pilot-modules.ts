@@ -1,0 +1,97 @@
+import type { Module } from "@scholara-x/schemas";
+
+export const PILOT_MODULES: Record<string, Module> = {
+  "math-ch04-quadratic-equations": {
+    id: "math-ch04-quadratic-equations",
+    subject: "MATH_041",
+    chapterNumber: 4,
+    title: "Quadratic Equations",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-math-ch04-01",
+        title: "Standard Form, Parabola & Discriminant",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-discriminant-roots",
+        type: "mcq",
+        prompt: "For 2x² − 4x + 3 = 0, what is the nature of the roots?",
+        options: [
+          "Two distinct real roots",
+          "Two equal real roots",
+          "No real roots",
+          "One real root",
+        ],
+        correctAnswer: "No real roots",
+        misconceptionTag: "sign_error",
+      },
+      {
+        id: "q2-numerical-root",
+        type: "numerical",
+        prompt: "Find the larger root of x² − 5x + 6 = 0.",
+        correctAnswer: 3,
+        tolerance: 0.01,
+        rubric: {
+          given: 0.5,
+          formula: 0.5,
+          substitution: 1,
+          finalUnit: 1,
+        },
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "sci-ch09-light-reflection-refraction": {
+    id: "sci-ch09-light-reflection-refraction",
+    subject: "SCI_086",
+    chapterNumber: 9,
+    title: "Light – Reflection & Refraction",
+    batchYear: "2026-27",
+    widgetId: "ray-optics-bench",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-sci-ch09-01",
+        title: "Spherical Mirrors & Focal Length Ray Diagrams",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-concave-focus",
+        type: "mcq",
+        prompt:
+          "An object is placed at 30 cm in front of a concave mirror of focal length 15 cm. Where is the image formed?",
+        options: [
+          "At 30 cm in front of the mirror",
+          "At 15 cm behind the mirror",
+          "At infinity",
+          "At 10 cm in front of the mirror",
+        ],
+        correctAnswer: "At 30 cm in front of the mirror",
+        misconceptionTag: "sign_error",
+      },
+      {
+        id: "q2-mirror-formula-v",
+        type: "numerical",
+        prompt:
+          "Using the mirror formula (1/f = 1/v + 1/u), find |v| in cm when f = −15 cm and u = −30 cm.",
+        correctAnswer: 30,
+        tolerance: 0.5,
+        unit: "cm",
+        rubric: {
+          given: 0.5,
+          formula: 0.5,
+          substitution: 1,
+          finalUnit: 1,
+        },
+        misconceptionTag: "unit_mismatch",
+      },
+    ],
+  },
+};

@@ -1,0 +1,45 @@
+{
+  "id": "math-ch04-quadratic-equations",
+  "subject": "MATH_041",
+  "chapterNumber": 4,
+  "title": "Quadratic Equations",
+  "batchYear": "2026-27",
+  "widgetId": "quadratic-parabola-explorer",
+  "masteryThreshold": 0.75,
+  "lessons": [
+    {
+      "id": "lesson-1-standard-form",
+      "title": "Standard Form & Discriminant",
+      "durationMinutes": 25
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1-discriminant-roots",
+      "type": "mcq",
+      "prompt": "For $2x^2 - 4x + 3 = 0$, what is the nature of the roots?",
+      "options": [
+        "Two distinct real roots",
+        "Two equal real roots",
+        "No real roots",
+        "One real root"
+      ],
+      "correctAnswer": "No real roots",
+      "misconceptionTag": "sign_error"
+    },
+    {
+      "id": "q2-numerical-root",
+      "type": "numerical",
+      "prompt": "Find the positive root of $x^2 - 5x + 6 = 0$ (enter the larger root).",
+      "correctAnswer": 3,
+      "tolerance": 0.01,
+      "rubric": {
+        "given": 0.5,
+        "formula": 0.5,
+        "substitution": 1,
+        "finalUnit": 1
+      },
+      "misconceptionTag": "concept_gap"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "scholara-x",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scholara X — Real-time private online tuition platform for CBSE Class 10 (2026–27 / 2027 board batch)",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @scholara-x/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "validate:schemas": "pnpm --filter @scholara-x/schemas validate"
+  }
+}

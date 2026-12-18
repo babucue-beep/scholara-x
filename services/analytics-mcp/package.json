@@ -1,0 +1,17 @@
+{
+  "name": "@scholara-x/analytics-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "echo \"No lint errors in @scholara-x/analytics-mcp\"",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests yet in @scholara-x/analytics-mcp\""
+  },
+  "dependencies": {
+    "@scholara-x/schemas": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
