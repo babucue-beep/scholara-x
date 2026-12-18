@@ -1,20 +1,33 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Scholara X Smoke Tests", () => {
-  test("home page loads pilot chapters without horizontal overflow on mobile", async ({
+  test("all routes have zero horizontal overflow across mobile, tablet, and desktop", async ({
     page,
   }) => {
-    await page.setViewportSize({ width: 360, height: 800 });
-    await page.goto("/");
+    const viewports = [
+      { width: 360, height: 800 },
+      { width: 768, height: 1024 },
+      { width: 1280, height: 800 },
+    ];
+    const routes = [
+      "/",
+      "/squad",
+      "/scheduler",
+      "/profile",
+      "/digest",
+      "/modules/math-ch04-quadratic-equations",
+    ];
 
-    await expect(page.getByText("Scholara X Live Classroom")).toBeVisible();
-    await expect(page.getByText("Quadratic Equations")).toBeVisible();
-    await expect(page.getByText("Light – Reflection & Refraction")).toBeVisible();
-
-    const hasOverflow = await page.evaluate(
-      () => document.documentElement.scrollWidth > window.innerWidth
-    );
-    expect(hasOverflow).toBe(false);
+    for (const vp of viewports) {
+      await page.setViewportSize(vp);
+      for (const route of routes) {
+        await page.goto(route);
+        const hasOverflow = await page.evaluate(
+          () => document.documentElement.scrollWidth > window.innerWidth
+        );
+        expect(hasOverflow, `Overflow on ${route} at ${vp.width}x${vp.height}`).toBe(false);
+      }
+    }
   });
 
   test("pilot classrooms render interactive SVG widgets and Mistake Mirror", async ({
