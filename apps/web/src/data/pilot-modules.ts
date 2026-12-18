@@ -1,7 +1,63 @@
-import type { Module } from "@scholara-x/schemas";
+import type { Module, SubjectCode } from "@scholara-x/schemas";
 import { NCERT_EXTRA_MODULES } from "./ncert-syllabus";
+import syllabusJson from "../../../../packages/schemas/cbse-10-syllabus-2026-27.json";
+
+const SYLLABUS_FALLBACK_MODULES: Record<string, Module> = Object.fromEntries(
+  (
+    syllabusJson as Array<{
+      id: string;
+      subject: string;
+      chapter: number;
+      title: string;
+      marks: number;
+      blueprint: string;
+    }>
+  ).map((item) => {
+    const validSubject: SubjectCode =
+      item.subject === "MATH_041" ||
+      item.subject === "MATH_241" ||
+      item.subject === "SCI_086" ||
+      item.subject === "SST_087" ||
+      item.subject === "ENG_184"
+        ? item.subject
+        : "LANG_IT";
+    return [
+      item.id,
+      {
+        id: item.id,
+        subject: validSubject,
+        chapterNumber: item.chapter,
+        title: item.title,
+        batchYear: "2026-27",
+        widgetId:
+          validSubject === "SCI_086"
+            ? "ray-optics-bench"
+            : "quadratic-parabola-explorer",
+        masteryThreshold: 0.75,
+        lessons: [
+          {
+            id: `${item.id}-l1`,
+            title: `${item.blueprint} (${item.marks} Marks)`,
+            durationMinutes: 25,
+          },
+        ],
+        questions: [
+          {
+            id: `${item.id}-q1`,
+            type: "mcq",
+            prompt: `Board-pattern check for ${item.title} (${item.blueprint}): Which step comes first in the CBSE marking rubric?`,
+            options: ["Given", "Formula", "Substitution", "Final Unit"],
+            correctAnswer: "Given",
+            misconceptionTag: "concept_gap",
+          },
+        ],
+      },
+    ];
+  })
+);
 
 export const PILOT_MODULES: Record<string, Module> = {
+  ...SYLLABUS_FALLBACK_MODULES,
   ...NCERT_EXTRA_MODULES,
   "math-ch04-quadratic-equations": {
     id: "math-ch04-quadratic-equations",
