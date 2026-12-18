@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { PILOT_MODULES } from "@/data/pilot-modules";
 import { SubjectFlipCard } from "@/components/SubjectFlipCard";
-import { LandingBannerLoop } from "@/components/LandingBannerLoop";
 
 const SUBJECT_STYLES: Record<
   string,
