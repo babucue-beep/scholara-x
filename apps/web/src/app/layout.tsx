@@ -62,7 +62,25 @@ export default function RootLayout({
             </nav>
           </div>
         </header>
-        <main className="mx-auto max-w-5xl px-4 py-6">{children}</main>
+        <main className="mx-auto max-w-5xl px-4 py-6 pb-24 sm:pb-8">{children}</main>
+        <nav className="no-print fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-slate-200 bg-white/95 py-2 backdrop-blur-md sm:hidden">
+          <Link href="/" className="flex flex-col items-center text-[11px] font-bold text-indigo-700">
+            <span>🏠</span>
+            <span>Hub</span>
+          </Link>
+          <Link href="/modules/math-ch04-quadratic-equations" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+            <span>🧪</span>
+            <span>Labs</span>
+          </Link>
+          <Link href="/exam/math-ch04-quadratic-equations" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+            <span>⚡</span>
+            <span>Quiz</span>
+          </Link>
+          <Link href="/digest" className="flex flex-col items-center text-[11px] font-bold text-slate-600">
+            <span>📊</span>
+            <span>Digest</span>
+          </Link>
+        </nav>
       </body>
     </html>
   );
