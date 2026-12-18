@@ -1,6 +1,8 @@
 import type { Module } from "@scholara-x/schemas";
+import { NCERT_EXTRA_MODULES } from "./ncert-syllabus";
 
 export const PILOT_MODULES: Record<string, Module> = {
+  ...NCERT_EXTRA_MODULES,
   "math-ch04-quadratic-equations": {
     id: "math-ch04-quadratic-equations",
     subject: "MATH_041",
