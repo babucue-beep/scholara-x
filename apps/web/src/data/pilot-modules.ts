@@ -182,4 +182,35 @@ export const PILOT_MODULES: Record<string, Module> = {
       },
     ],
   },
+  "math-basic-ch03-linear-equations": {
+    id: "math-basic-ch03-linear-equations",
+    subject: "MATH_241",
+    chapterNumber: 3,
+    title: "Pair of Linear Equations (Basic)",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-math241-ch03-01",
+        title: "Graphical Method & Consistency Conditions",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-linear-parallel",
+        type: "mcq",
+        prompt: "If a1/a2 = b1/b2 ≠ c1/c2, the pair of linear equations represents:",
+        options: [
+          "Intersecting lines",
+          "Parallel lines (no solution)",
+          "Coincident lines",
+          "Perpendicular lines",
+        ],
+        correctAnswer: "Parallel lines (no solution)",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
 };
