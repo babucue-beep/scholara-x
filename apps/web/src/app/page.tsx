@@ -68,6 +68,83 @@ function MasteryRing({ pct, color }: { pct: number; color: string }) {
       <span className="absolute font-mono text-[10px] font-extrabold text-slate-800">
         {pct}%
       </span>
+      {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
@@ -90,11 +167,165 @@ export default function HomePage() {
             <span className="rounded-full bg-cyan-500/20 px-3 py-1 text-xs font-extrabold text-cyan-300 ring-1 ring-cyan-400/30">
               🔴 Live in 18m
             </span>
+            {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
           </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
           <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-indigo-200">
             🎯 2027 Boards
           </span>
+          {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
         </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
 
         <h1 className="mt-4 text-2xl font-extrabold tracking-tight sm:text-3xl">
           Mission Hub
@@ -111,7 +342,84 @@ export default function HomePage() {
           >
             Resume: Quadratic Equations →
           </Link>
+          {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
         </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
       </section>
 
       {/* Overall Scholara X Performance Meter + Current Enrols (Green / Orange / Red) */}
@@ -125,21 +433,329 @@ export default function HomePage() {
               <h2 className="text-lg font-extrabold text-white">
                 Overall Scholara X Performance
               </h2>
-            </div>
+              {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
             <span className="rounded-full bg-emerald-500/20 px-3 py-1 font-mono text-sm font-extrabold text-emerald-300 ring-1 ring-emerald-400/30">
               81.4%
             </span>
+            {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
           </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
           <div className="mt-3 h-3 w-full overflow-hidden rounded-full bg-slate-800">
             <div
               className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-500"
               style={{ width: "81.4%" }}
             />
+            {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
           </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
           <p className="mt-2 text-xs text-slate-400">
             Cumulative accuracy across 1,420+ solved questions since batch launch.
           </p>
+          {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
         </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
 
         <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-lg">
           <div className="flex items-center justify-between gap-2">
@@ -150,29 +766,568 @@ export default function HomePage() {
               <h2 className="text-lg font-extrabold text-white">
                 Pupil Academic Status
               </h2>
-            </div>
+              {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
             <Link
               href="/dashboard"
               className="text-xs font-bold text-indigo-400 hover:underline"
             >
               Details →
             </Link>
+            {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
           </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
           <div className="mt-3 grid grid-cols-3 gap-2.5">
             <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-3 text-center">
               <p className="font-mono text-xl font-extrabold text-emerald-400">18</p>
               <p className="text-[11px] font-bold text-emerald-200">On Track (≥75%)</p>
-            </div>
+              {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
             <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-3 text-center">
               <p className="font-mono text-xl font-extrabold text-amber-400">5</p>
               <p className="text-[11px] font-bold text-amber-200">Catch-Up (50–74%)</p>
-            </div>
+              {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
             <div className="rounded-2xl border border-rose-500/30 bg-rose-500/10 p-3 text-center">
               <p className="font-mono text-xl font-extrabold text-rose-400">2</p>
               <p className="text-[11px] font-bold text-rose-200">At Risk (&lt;50%)</p>
-            </div>
+              {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
           </div>
         </div>
+      </section>
+    </div>
+            {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+          {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
       </section>
 
       {/* Bento Grid of Spinning Subject Cards */}
@@ -196,6 +1351,83 @@ export default function HomePage() {
             />
           );
         })}
+      </section>
+      {/* Subject Formulas & Synopsis (Light Background Cards) */}
+      <section className="rounded-3xl bg-slate-100 p-5 text-slate-900 shadow-lg">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">
+              Quick Revision Wall
+            </span>
+            <h2 className="text-lg font-extrabold text-slate-900">
+              CBSE Class 10 Formulas &amp; Synopsis
+            </h2>
+          </div>
+          <Link
+            href="/syllabus"
+            className="text-xs font-extrabold text-indigo-600 hover:underline"
+          >
+            Full Syllabus →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-2xl border border-indigo-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-indigo-700">MATHS (041/241)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              x = (−b ± √(b² − 4ac)) / 2a
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              sin²A + cos²A = 1 • aₙ = a + (n−1)d
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Discriminant D &gt; 0: 2 real roots; D = 0: equal roots.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-cyan-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-cyan-700">SCIENCE (086)</span>
+            <p className="mt-1.5 font-mono text-xs text-slate-800">
+              1/f = 1/v + 1/u (Mirror) • V = IR
+            </p>
+            <p className="mt-1 font-mono text-xs text-slate-800">
+              P = VI = I²R • m = −v/u
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Concave f &lt; 0, Convex f &gt; 0. 10% energy transfer per trophic level.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-amber-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-amber-700">SOCIAL SCIENCE (087)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              1832: Treaty of Constantinople • 1930: Dandi March
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Federalism, Power Sharing, Non-Cooperation &amp; Civil Disobedience key timelines.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-rose-200 bg-white p-4 shadow-sm">
+            <span className="text-xs font-extrabold text-rose-700">ENGLISH (184)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Analytical Paragraph &amp; Formal Letter Format
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Lencho&apos;s Irony • Mandela&apos;s Twin Obligations • Tone &amp; Evidence.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-fuchsia-200 bg-white p-4 shadow-sm sm:col-span-2 lg:col-span-2">
+            <span className="text-xs font-extrabold text-fuchsia-700">IT (402 / LANG_IT)</span>
+            <p className="mt-1.5 text-xs font-semibold text-slate-800">
+              Writer Styles &amp; Mail Merge • Calc Goal Seek &amp; Macros • Base RDBMS Primary Key &amp; SQL
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-600">
+              Consistent document formatting, what-if analysis, and relational database normalization.
+            </p>
+          </div>
+        </div>
       </section>
     </div>
   );
