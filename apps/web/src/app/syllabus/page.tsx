@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import syllabusData from "../../../../../packages/schemas/cbse-10-syllabus-2026-27.json";
+import { resolveLabRoute } from "@/lib/lab-registry";
 
 type ChapterStatus = "not_started" | "in_progress" | "mastered";
 
@@ -138,12 +139,17 @@ export default function SyllabusPage() {
               </div>
 
               <div className="mt-4 flex gap-2">
-                <Link
-                  href={`/modules/${item.id}`}
-                  className="inline-flex min-h-[40px] flex-1 items-center justify-center rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-extrabold text-white hover:bg-indigo-500"
-                >
-                  Open Lab
-                </Link>
+                {(() => {
+                  const target = resolveLabRoute(item);
+                  return (
+                    <Link
+                      href={target.href}
+                      className="inline-flex min-h-[40px] flex-1 items-center justify-center rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-extrabold text-white hover:bg-indigo-500"
+                    >
+                      {target.label}
+                    </Link>
+                  );
+                })()}
                 <Link
                   href={`/exam/${item.id}`}
                   className="inline-flex min-h-[40px] items-center justify-center rounded-xl border border-white/15 bg-slate-950 px-3 py-1.5 text-xs font-extrabold text-slate-200 hover:bg-slate-800"
