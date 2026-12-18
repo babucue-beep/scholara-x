@@ -7,6 +7,7 @@ import type { ColabSku } from "@/data/colab-skus";
 export function DebriefSheet({ sku }: { sku: ColabSku }) {
   const [earnedSteps, setEarnedSteps] = useState(3);
   const [errorTag, setErrorTag] = useState<string | null>(null);
+  const [splitCode, setSplitCode] = useState<string>("CL-2027");
 
   useEffect(() => {
     try {
@@ -16,13 +17,22 @@ export function DebriefSheet({ sku }: { sku: ColabSku }) {
         if (typeof d.earnedSteps === "number") setEarnedSteps(d.earnedSteps);
         if (d.errorTag) setErrorTag(d.errorTag);
       }
+      const entRaw = localStorage.getItem(`colab:entitlement:${sku.slug}`);
+      if (entRaw) {
+        const ent = JSON.parse(entRaw);
+        if (ent.splitCode) setSplitCode(ent.splitCode);
+      }
     } catch {
       // Ignore storage errors
     }
   }, [sku.slug]);
 
+  const origin =
+    typeof window !== "undefined"
+      ? window.location.origin
+      : "https://scholara-x-g61v.vercel.app";
   const shareText = encodeURIComponent(
-    `Join my 2-for-1 Co-Lab CBSE Class 10 Sprint (${sku.title}): https://scholara-x-g61v.vercel.app/colab/sprint/${sku.slug}`
+    `Claim your free 2-for-1 Co-Lab CBSE Class 10 seat (${sku.title}): ${origin}/colab/split/${splitCode}`
   );
 
   return (

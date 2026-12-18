@@ -16,13 +16,35 @@ export function CheckoutDrawer({ sku, onClose }: CheckoutDrawerProps) {
   const [phone, setPhone] = useState("");
   const [rail, setRail] = useState<(typeof UPI_RAILS)[number]>("GPay");
   const [splitEnabled, setSplitEnabled] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   if (!sku) return null;
 
-  const splitCode = `COLAB-${sku.subject_code}-${(phone.slice(-4) || "2027")}`;
+  const splitCode = `CL-${sku.subject_code}-${phone.slice(-4) || "2027"}`;
 
-  const handleUnlock = () => {
+  const handleUnlock = async () => {
+    setLoading(true);
+    setError(null);
     try {
+      const res = await fetch("/api/colab/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          skuSlug: sku.slug,
+          phone: phone.trim() || "guest",
+          splitEnabled,
+        }),
+      });
+      const data = (await res.json()) as {
+        mode?: "razorpay" | "test";
+        splitCode?: string | null;
+        redirectUrl?: string;
+        error?: string;
+      };
+      if (!res.ok) throw new Error(data.error ?? "Checkout failed");
+
+      const finalSplitCode = data.splitCode ?? (splitEnabled ? splitCode : null);
       localStorage.setItem(
         `colab:entitlement:${sku.slug}`,
         JSON.stringify({
@@ -30,14 +52,17 @@ export function CheckoutDrawer({ sku, onClose }: CheckoutDrawerProps) {
           phone: phone.trim() || "guest",
           rail,
           splitEnabled,
-          splitCode: splitEnabled ? splitCode : null,
+          splitCode: finalSplitCode,
           unlockedAt: new Date().toISOString(),
         })
       );
-    } catch {
-      // Ignore storage errors
+
+      router.push(data.redirectUrl ?? `/colab/sprint/${sku.slug}`);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Checkout failed");
+    } finally {
+      setLoading(false);
     }
-    router.push(`/colab/sprint/${sku.slug}`);
   };
 
   return (
@@ -122,12 +147,19 @@ export function CheckoutDrawer({ sku, onClose }: CheckoutDrawerProps) {
             </p>
           )}
 
+          {error && (
+            <p className="rounded-[6px] border border-[#DC2626]/30 bg-[#FEF2F2] px-3 py-1.5 text-xs text-[#DC2626]">
+              {error}
+            </p>
+          )}
+
           <button
             type="button"
+            disabled={loading}
             onClick={handleUnlock}
-            className="min-h-[46px] w-full rounded-[6px] bg-[#1D4ED8] px-4 py-2.5 font-mono text-sm font-bold text-white hover:bg-[#1E40AF]"
+            className="min-h-[46px] w-full rounded-[6px] bg-[#1D4ED8] px-4 py-2.5 font-mono text-sm font-bold text-white hover:bg-[#1E40AF] disabled:opacity-60"
           >
-            START PREP NOW · {sku.price_label}
+            {loading ? "PROCESSING..." : `START PREP NOW · ${sku.price_label}`}
           </button>
         </div>
       </div>
