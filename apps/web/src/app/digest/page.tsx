@@ -14,6 +14,7 @@ interface RemediationItem {
 export default function ParentDigestPage() {
   const [queue, setQueue] = useState<RemediationItem[]>([]);
   const [copied, setCopied] = useState(false);
+  const [whatsappNumber, setWhatsappNumber] = useState("");
 
   useEffect(() => {
     try {
@@ -31,6 +32,11 @@ export default function ParentDigestPage() {
     `72-Hour Revision Queue: ${queue.length} item(s)`,
     ...queue.map((q) => `- ${q.moduleTitle}: ${q.misconceptionTag}`),
   ].join("\n");
+
+  const cleanPhone = whatsappNumber.replace(/[^\d]/g, "");
+  const whatsappUrl = cleanPhone
+    ? `https://wa.me/${cleanPhone}?text=${encodeURIComponent(whatsappText)}`
+    : `https://wa.me/?text=${encodeURIComponent(whatsappText)}`;
 
   const handleCopy = async () => {
     try {
@@ -53,13 +59,28 @@ export default function ParentDigestPage() {
             CBSE Class 10 (2026–27) — Weekly Summary
           </h1>
         </div>
-        <div className="no-print flex gap-2">
+        <div className="no-print flex flex-wrap items-center gap-2">
+          <input
+            type="tel"
+            placeholder="Parent WhatsApp (+91...)"
+            value={whatsappNumber}
+            onChange={(e) => setWhatsappNumber(e.target.value)}
+            className="h-11 rounded-lg border border-slate-300 px-3 text-xs text-slate-900"
+          />
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="min-h-[44px] inline-flex items-center rounded-lg bg-emerald-600 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-700"
+          >
+            Send via WhatsApp
+          </a>
           <button
             type="button"
             onClick={handleCopy}
             className="min-h-[44px] rounded-lg border border-emerald-600 px-3 py-2 text-xs font-semibold text-emerald-700 hover:bg-emerald-50"
           >
-            {copied ? "Copied!" : "Copy WhatsApp Summary"}
+            {copied ? "Copied!" : "Copy Summary"}
           </button>
           <button
             type="button"
