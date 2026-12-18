@@ -43,30 +43,36 @@ export default function RootLayout({
                 Class 10 • 2026–27
               </span>
             </Link>
-            <nav className="flex items-center gap-3 text-xs font-semibold text-slate-300 sm:gap-5 sm:text-sm">
+            <nav className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-300 sm:gap-3 sm:text-sm">
+              <Link
+                href="/syllabus"
+                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+              >
+                Syllabus
+              </Link>
+              <Link
+                href="/planner"
+                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+              >
+                Planner
+              </Link>
               <Link
                 href="/squad"
-                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+                className="hidden rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white sm:inline"
               >
                 Squad
               </Link>
               <Link
-                href="/scheduler"
-                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+                href="/demo"
+                className="rounded-lg bg-fuchsia-500/20 px-2.5 py-1 text-fuchsia-300 ring-1 ring-fuchsia-400/30 hover:bg-fuchsia-500/30"
               >
-                Mocks
+                Walkthrough Demo
               </Link>
               <Link
-                href="/profile"
-                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
+                href="/onboarding"
+                className="rounded-lg bg-indigo-600 px-2.5 py-1 font-bold text-white hover:bg-indigo-500"
               >
-                Profile
-              </Link>
-              <Link
-                href="/digest"
-                className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
-              >
-                Digest
+                Onboard Student
               </Link>
             </nav>
           </div>

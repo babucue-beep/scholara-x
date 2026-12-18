@@ -11,6 +11,10 @@ test.describe("Scholara X Smoke Tests", () => {
     ];
     const routes = [
       "/",
+      "/onboarding",
+      "/syllabus",
+      "/planner",
+      "/demo",
       "/squad",
       "/scheduler",
       "/profile",
