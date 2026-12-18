@@ -11,8 +11,12 @@ import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
-  const isMaths = module.subject === "MATH_041" || module.subject === "MATH_241";
-  const isScience = module.subject === "SCI_086";
+  const showParabola =
+    module.id === "math-ch04-quadratic-equations" ||
+    module.id === "math-ch02-polynomials";
+  const showRayOptics =
+    module.id === "sci-ch09-light-reflection-refraction" ||
+    module.id === "sci-ch10-human-eye";
 
   return (
     <div className="space-y-6">
@@ -40,9 +44,9 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
       </div>
 
       {/* Subject-Appropriate Interactive Lab or Concept Synopsis */}
-      {isMaths ? (
+      {showParabola ? (
         <QuadraticParabolaWidget />
-      ) : isScience ? (
+      ) : showRayOptics ? (
         <RayOpticsBenchWidget />
       ) : (
         <div className="rounded-2xl border border-white/10 bg-slate-900/90 p-5 text-white shadow-lg">
@@ -60,12 +64,12 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
       {/* Live Poll & Mistake Mirror */}
       <LiveMistakeMirror
         question={
-          isMaths
+          showParabola
             ? "Quick Poll: If b² − 4ac < 0, how many times does the parabola cut the x-axis?"
             : "Quick Poll: For a concave mirror, if object is at C (u = 2f), what is the magnification m?"
         }
         options={
-          isMaths
+          showParabola
             ? [
                 { label: "0 times (no real roots)", isCorrect: true },
                 { label: "2 times", isCorrect: false, misconceptionTag: "concept_gap" },
