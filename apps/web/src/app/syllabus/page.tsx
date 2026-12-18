@@ -18,11 +18,11 @@ interface SyllabusItem {
 const SUBJECT_FILTERS = [
   "ALL",
   "MATH_041",
-  "MATH_241",
   "SCI_086",
   "SST_087",
   "ENG_184",
-  "LANG_IT",
+  "TAMIL_006",
+  "IT_402",
 ];
 
 const STATUS_BADGE: Record<ChapterStatus, string> = {

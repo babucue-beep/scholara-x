@@ -9,7 +9,8 @@ const SUBJECT_OPTIONS = [
   { code: "SCI_086", label: "Science (086)" },
   { code: "SST_087", label: "Social Science (087)" },
   { code: "ENG_184", label: "English (184)" },
-  { code: "LANG_IT", label: "IT / 2nd Language" },
+  { code: "TAMIL_006", label: "Tamil (006)" },
+  { code: "IT_402", label: "Information Technology (402)" },
 ];
 
 export default function OnboardingPage() {
@@ -62,7 +63,7 @@ export default function OnboardingPage() {
           onboardedAt: new Date().toISOString(),
         })
       );
-      router.push("/");
+      router.push("/dashboard");
     } catch (err) {
       setStatus(
         err instanceof Error
