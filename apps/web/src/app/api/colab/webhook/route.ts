@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { createHmac, randomBytes } from "node:crypto";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
+import { sendWhatsAppTemplate } from "@/lib/whatsapp-cloud";
 
 export async function POST(request: Request) {
   const secret = process.env.RAZORPAY_WEBHOOK_SECRET ?? "";
@@ -65,6 +66,15 @@ export async function POST(request: Request) {
     },
     { onConflict: "payment_ref" }
   );
+
+  // Soft-fail WhatsApp receipt/split notification
+  if (notes.phone) {
+    await sendWhatsAppTemplate({
+      to: notes.phone,
+      templateName: "colab_sachet_receipt",
+      params: [skuSlug, splitCode ?? "N/A"],
+    });
+  }
 
   return NextResponse.json({
     ok: true,
