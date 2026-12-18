@@ -66,7 +66,9 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
         question={
           showParabola
             ? "Quick Poll: If b² − 4ac < 0, how many times does the parabola cut the x-axis?"
-            : "Quick Poll: For a concave mirror, if object is at C (u = 2f), what is the magnification m?"
+            : showRayOptics
+              ? "Quick Poll: For a concave mirror, if object is at C (u = 2f), what is the magnification m?"
+              : `Quick Poll: ${module.questions[0]?.prompt ?? module.title}`
         }
         options={
           showParabola
@@ -75,11 +77,22 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
                 { label: "2 times", isCorrect: false, misconceptionTag: "concept_gap" },
                 { label: "1 time", isCorrect: false, misconceptionTag: "sign_error" },
               ]
-            : [
-                { label: "m = −1 (same size, inverted)", isCorrect: true },
-                { label: "m = +1 (same size, erect)", isCorrect: false, misconceptionTag: "sign_error" },
-                { label: "m = −2 (magnified)", isCorrect: false, misconceptionTag: "concept_gap" },
-              ]
+            : showRayOptics
+              ? [
+                  { label: "m = −1 (same size, inverted)", isCorrect: true },
+                  { label: "m = +1 (same size, erect)", isCorrect: false, misconceptionTag: "sign_error" },
+                  { label: "m = −2 (magnified)", isCorrect: false, misconceptionTag: "concept_gap" },
+                ]
+              : (module.questions[0]?.options ?? ["Option A", "Option B"]).map(
+                  (opt) => ({
+                    label: opt,
+                    isCorrect: opt === String(module.questions[0]?.correctAnswer),
+                    misconceptionTag:
+                      opt === String(module.questions[0]?.correctAnswer)
+                        ? undefined
+                        : module.questions[0]?.misconceptionTag ?? "concept_gap",
+                  })
+                )
         }
       />
 
