@@ -94,4 +94,92 @@ export const PILOT_MODULES: Record<string, Module> = {
       },
     ],
   },
+  "sst-ch01-rise-of-nationalism": {
+    id: "sst-ch01-rise-of-nationalism",
+    subject: "SST_087",
+    chapterNumber: 1,
+    title: "The Rise of Nationalism in Europe",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-sst-ch01-01",
+        title: "French Revolution & Unification of Germany/Italy",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-sst-treaty",
+        type: "mcq",
+        prompt: "Which treaty recognized Greece as an independent nation in 1832?",
+        options: [
+          "Treaty of Vienna",
+          "Treaty of Constantinople",
+          "Treaty of Versailles",
+          "Treaty of Frankfurt",
+        ],
+        correctAnswer: "Treaty of Constantinople",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "eng-ch01-letter-to-god": {
+    id: "eng-ch01-letter-to-god",
+    subject: "ENG_184",
+    chapterNumber: 1,
+    title: "A Letter to God",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-eng-ch01-01",
+        title: "Theme, Irony & Character Sketch of Lencho",
+        durationMinutes: 20,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-eng-irony",
+        type: "mcq",
+        prompt: "Why did Lencho call the post office employees 'a bunch of crooks'?",
+        options: [
+          "He received only 70 pesos instead of 100",
+          "They refused to post his letter",
+          "They laughed at his handwriting",
+          "The hailstorm destroyed his crops",
+        ],
+        correctAnswer: "He received only 70 pesos instead of 100",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "it-ch01-digital-documentation": {
+    id: "it-ch01-digital-documentation",
+    subject: "LANG_IT",
+    chapterNumber: 1,
+    title: "Digital Documentation (Advanced)",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-it-ch01-01",
+        title: "Styles, Templates & Mail Merge",
+        durationMinutes: 20,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-it-styles",
+        type: "mcq",
+        prompt: "Which feature in LibreOffice Writer applies consistent formatting across headings?",
+        options: ["Styles", "Mail Merge", "Track Changes", "Macro"],
+        correctAnswer: "Styles",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
 };
