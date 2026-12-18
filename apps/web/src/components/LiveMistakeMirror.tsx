@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { motion } from "framer-motion";
 import type { ErrorTaxonomy } from "@scholara-x/schemas";
 
 interface PollOption {
@@ -38,18 +39,18 @@ export function LiveMistakeMirror({
   const totalVotes = Object.values(counts).reduce((a, b) => a + b, 0);
 
   return (
-    <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
-      <div className="mb-2 flex items-center justify-between">
-        <h3 className="text-base font-semibold text-slate-900">
+    <section className="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-base font-extrabold text-slate-900">
           Live Poll &amp; Mistake Mirror
         </h3>
-        <span className="rounded-full bg-rose-50 px-2.5 py-0.5 text-xs font-medium text-rose-700">
-          Anonymous Cohort View ({totalVotes} responses)
+        <span className="rounded-full bg-rose-50 px-3 py-0.5 text-xs font-bold text-rose-700">
+          Anonymous Cohort ({totalVotes} votes)
         </span>
       </div>
-      <p className="mb-3 text-sm text-slate-700">{question}</p>
+      <p className="mb-3 text-sm font-medium text-slate-700">{question}</p>
 
-      <div className="space-y-2">
+      <div className="space-y-2.5">
         {options.map((opt) => {
           const count = counts[opt.label] ?? 0;
           const pct = totalVotes > 0 ? Math.round((count / totalVotes) * 100) : 0;
@@ -59,20 +60,26 @@ export function LiveMistakeMirror({
               key={opt.label}
               type="button"
               onClick={() => handleVote(opt.label)}
-              className={`flex min-h-[44px] w-full items-center justify-between rounded-lg border px-3 py-2 text-left text-sm transition ${
+              className={`relative flex min-h-[44px] w-full items-center justify-between overflow-hidden rounded-xl border-2 px-3.5 py-2 text-left text-sm transition active:translate-y-0.5 ${
                 isPicked
-                  ? "border-indigo-600 bg-indigo-50 font-medium text-indigo-900"
-                  : "border-slate-200 bg-slate-50 hover:bg-slate-100"
+                  ? "border-indigo-600 bg-indigo-50/70 font-bold text-indigo-950"
+                  : "border-slate-200 bg-slate-50 font-semibold text-slate-700 hover:bg-slate-100"
               }`}
             >
-              <span>{opt.label}</span>
-              <span className="flex items-center gap-2 text-xs">
+              <motion.div
+                className="absolute inset-y-0 left-0 bg-indigo-500/10"
+                initial={{ width: 0 }}
+                animate={{ width: `${pct}%` }}
+                transition={{ duration: 0.35 }}
+              />
+              <span className="relative z-10">{opt.label}</span>
+              <span className="relative z-10 flex items-center gap-2 text-xs">
                 {!opt.isCorrect && opt.misconceptionTag && (
-                  <span className="rounded bg-amber-100 px-1.5 py-0.5 text-amber-800">
+                  <span className="rounded-md bg-amber-100 px-2 py-0.5 font-bold text-amber-800">
                     {TAXONOMY_LABELS[opt.misconceptionTag]}
                   </span>
                 )}
-                <span className="font-semibold text-slate-600">{pct}%</span>
+                <span className="font-mono font-bold text-slate-700">{pct}%</span>
               </span>
             </button>
           );

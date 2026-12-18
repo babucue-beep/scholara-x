@@ -12,6 +12,12 @@ alter table public.exams enable row level security;
 alter table public.attempts enable row level security;
 alter table public.telemetry_events enable row level security;
 
+-- Base table privileges for Supabase roles (RLS policies enforce row-level access)
+grant usage on schema public to anon, authenticated;
+grant select on public.batches, public.modules, public.lessons, public.assignments, public.exams to authenticated;
+grant select, update on public.users to authenticated;
+grant select, insert on public.attempts, public.telemetry_events to authenticated;
+
 -- Helper functions
 create or replace function public.current_user_role()
 returns user_role
