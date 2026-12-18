@@ -11,35 +11,51 @@ import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
-  const isMaths = module.widgetId === "quadratic-parabola-explorer";
+  const isMaths = module.subject === "MATH_041" || module.subject === "MATH_241";
+  const isScience = module.subject === "SCI_086";
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-indigo-100 bg-indigo-50/70 p-4">
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-indigo-400/20 bg-slate-900/90 p-4">
         <div>
-          <span className="text-xs font-semibold uppercase tracking-wide text-indigo-700">
+          <span className="text-xs font-semibold uppercase tracking-wide text-indigo-400">
             {module.subject} • Chapter {module.chapterNumber}
           </span>
-          <h1 className="text-xl font-bold text-slate-900">{module.title}</h1>
+          <h1 className="text-xl font-bold text-white">{module.title}</h1>
         </div>
         <div className="flex flex-wrap gap-2">
           <a
             href="#live-audio"
-            className="min-h-[44px] inline-flex items-center rounded-lg border border-indigo-300 bg-white px-3 py-2 text-xs font-semibold text-indigo-700 hover:bg-indigo-50"
+            className="min-h-[44px] inline-flex items-center rounded-lg border border-indigo-400/30 bg-slate-950 px-3 py-2 text-xs font-semibold text-indigo-300 hover:bg-slate-800"
           >
             Join Live Audio/Video (Meet)
           </a>
           <Link
             href={`/exam/${module.id}`}
-            className="min-h-[44px] inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700"
+            className="min-h-[44px] inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
           >
             Start Module Exam
           </Link>
         </div>
       </div>
 
-      {/* Interactive Canvas */}
-      {isMaths ? <QuadraticParabolaWidget /> : <RayOpticsBenchWidget />}
+      {/* Subject-Appropriate Interactive Lab or Concept Synopsis */}
+      {isMaths ? (
+        <QuadraticParabolaWidget />
+      ) : isScience ? (
+        <RayOpticsBenchWidget />
+      ) : (
+        <div className="rounded-2xl border border-white/10 bg-slate-900/90 p-5 text-white shadow-lg">
+          <span className="text-xs font-bold uppercase tracking-wider text-amber-400">
+            Chapter Concept &amp; Board Focus
+          </span>
+          <h2 className="mt-1 text-lg font-extrabold">{module.title}</h2>
+          <p className="mt-1 text-sm text-slate-300">
+            {module.lessons[0]?.title ?? "Core CBSE Board Concepts"} •{" "}
+            {module.lessons[0]?.durationMinutes ?? 25} mins
+          </p>
+        </div>
+      )}
 
       {/* Live Poll & Mistake Mirror */}
       <LiveMistakeMirror
