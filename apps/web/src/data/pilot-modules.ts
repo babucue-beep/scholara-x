@@ -213,4 +213,113 @@ export const PILOT_MODULES: Record<string, Module> = {
       },
     ],
   },
+  "math-ch08-trigonometry": {
+    id: "math-ch08-trigonometry",
+    subject: "MATH_041",
+    chapterNumber: 8,
+    title: "Introduction to Trigonometry",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-math-ch08-01",
+        title: "Trigonometric Ratios & Standard Identities",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-trig-identity",
+        type: "numerical",
+        prompt: "Evaluate: 9 sec²A − 9 tan²A",
+        correctAnswer: 9,
+        tolerance: 0.01,
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "sci-ch01-chemical-reactions": {
+    id: "sci-ch01-chemical-reactions",
+    subject: "SCI_086",
+    chapterNumber: 1,
+    title: "Chemical Reactions & Equations",
+    batchYear: "2026-27",
+    widgetId: "ray-optics-bench",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-sci-ch01-01",
+        title: "Balancing Equations & Types of Reactions",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-sci-redox",
+        type: "mcq",
+        prompt: "In CuO + H₂ → Cu + H₂O, which substance is reduced?",
+        options: ["CuO", "H₂", "Cu", "H₂O"],
+        correctAnswer: "CuO",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "sst-ch02-nationalism-in-india": {
+    id: "sst-ch02-nationalism-in-india",
+    subject: "SST_087",
+    chapterNumber: 2,
+    title: "Nationalism in India",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-sst-ch02-01",
+        title: "Non-Cooperation & Civil Disobedience Movements",
+        durationMinutes: 25,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-sst-dandi",
+        type: "mcq",
+        prompt: "In which year did Mahatma Gandhi launch the Dandi Salt March?",
+        options: ["1920", "1930", "1942", "1919"],
+        correctAnswer: "1930",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
+  "eng-ch02-nelson-mandela": {
+    id: "eng-ch02-nelson-mandela",
+    subject: "ENG_184",
+    chapterNumber: 2,
+    title: "Nelson Mandela: Long Walk to Freedom",
+    batchYear: "2026-27",
+    widgetId: "quadratic-parabola-explorer",
+    masteryThreshold: 0.75,
+    lessons: [
+      {
+        id: "lesson-eng-ch02-01",
+        title: "Twin Obligations & Triumph over Apartheid",
+        durationMinutes: 20,
+      },
+    ],
+    questions: [
+      {
+        id: "q1-eng-mandela",
+        type: "mcq",
+        prompt: "According to Mandela, what is courage?",
+        options: [
+          "Absence of fear",
+          "Triumph over fear",
+          "Physical strength",
+          "Avoiding danger",
+        ],
+        correctAnswer: "Triumph over fear",
+        misconceptionTag: "concept_gap",
+      },
+    ],
+  },
 };
