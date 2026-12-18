@@ -37,8 +37,16 @@ const DEFAULT_STYLE = {
   borderBottom: "border-b-4 border-indigo-800",
 };
 
+const CORE_SUBJECT_CARDS = [
+  PILOT_MODULES["math-ch04-quadratic-equations"],
+  PILOT_MODULES["sci-ch09-light-reflection-refraction"],
+  PILOT_MODULES["sst-ch01-rise-of-nationalism"],
+  PILOT_MODULES["eng-ch01-letter-to-god"],
+  PILOT_MODULES["it-ch01-digital-documentation"],
+].filter((m): m is NonNullable<typeof m> => Boolean(m));
+
 export default function HomePage() {
-  const modules = Object.values(PILOT_MODULES);
+  const modules = CORE_SUBJECT_CARDS;
 
   return (
     <div className="space-y-6">
