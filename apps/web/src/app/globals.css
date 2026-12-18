@@ -1,15 +1,28 @@
 @import "tailwindcss";
+@source "../../packages/sim-engine/src";
 
 @layer base {
+  html,
   body {
+    background-color: #0A0A12 !important;
+    color: #F8FAFC !important;
+    min-height: 100vh;
     font-family: var(--font-sans), system-ui, sans-serif;
   }
-  code, pre, .font-mono {
+
+  code,
+  pre,
+  .font-mono {
     font-family: var(--font-mono), monospace;
   }
 }
 
 @media print {
+  html,
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
   .no-print {
     display: none !important;
   }
