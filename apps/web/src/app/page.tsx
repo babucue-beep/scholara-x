@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PILOT_MODULES } from "@/data/pilot-modules";
 import { SubjectFlipCard } from "@/components/SubjectFlipCard";
+import { ButtonHintBubble } from "@/components/SimpleCopyHint";
 
 const SUBJECT_STYLES: Record<
   string,
@@ -75,16 +76,18 @@ export default function HomePage() {
               Today&apos;s Study Plan
             </h1>
             <p className="mt-1.5 max-w-xl text-sm text-indigo-200">
-              Level up Maths, Science, SST, English &amp; IT with interactive labs,
-              live mistake mirrors, and 72h revision drills.
+              Practice Maths, Science, SST, English &amp; IT with interactive labs,
+              clear feedback on why you lost marks, and 3-day retry drills.
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
-              <Link
-                href="/modules/math-ch04-quadratic-equations"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border-b-4 border-indigo-800 bg-gradient-to-r from-indigo-500 to-violet-500 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-indigo-500/30 transition hover:brightness-110 active:translate-y-1 active:border-b-0"
-              >
-                Resume: Quadratic Equations →
-              </Link>
+              <ButtonHintBubble hint="Opens your last chapter right where you stopped">
+                <Link
+                  href="/modules/math-ch04-quadratic-equations"
+                  className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border-b-4 border-indigo-800 bg-gradient-to-r from-indigo-500 to-violet-500 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-indigo-500/30 transition hover:brightness-110 active:translate-y-1 active:border-b-0"
+                >
+                  Resume: Quadratic Equations →
+                </Link>
+              </ButtonHintBubble>
             </div>
           </div>
           <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/5 shadow-lg">
@@ -103,10 +106,10 @@ export default function HomePage() {
           <div className="flex items-center justify-between gap-2">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-400">
-                All-Time Cohort Meter
+                BATCH PROGRESS
               </span>
               <h2 className="text-lg font-extrabold text-white">
-                Overall Scholara X Performance
+                Average Test Score
               </h2>
             </div>
             <span className="rounded-full bg-emerald-500/20 px-3 py-1 font-mono text-sm font-extrabold text-emerald-300 ring-1 ring-emerald-400/30">
@@ -128,10 +131,10 @@ export default function HomePage() {
           <div className="flex items-center justify-between gap-2">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400">
-                Current Enrols (25 Pupils)
+                ACTIVE STUDENTS (25)
               </span>
               <h2 className="text-lg font-extrabold text-white">
-                Pupil Academic Status
+                Student Progress Status
               </h2>
             </div>
             <Link

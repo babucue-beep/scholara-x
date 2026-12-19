@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { ButtonHintBubble } from "@/components/SimpleCopyHint";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -48,13 +49,13 @@ export default function RootLayout({
                 href="/syllabus"
                 className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
               >
-                Syllabus
+                All 57 Chapters
               </Link>
               <Link
                 href="/planner"
                 className="rounded-lg px-2 py-1 hover:bg-white/10 hover:text-white"
               >
-                Planner
+                School Exam Calendar
               </Link>
               <Link
                 href="/squad"
@@ -74,18 +75,22 @@ export default function RootLayout({
               >
                 Login
               </Link>
-              <Link
-                href="/demo"
-                className="rounded-lg bg-fuchsia-500/20 px-2.5 py-1 text-fuchsia-300 ring-1 ring-fuchsia-400/30 hover:bg-fuchsia-500/30"
-              >
-                Walkthrough Demo
-              </Link>
-              <Link
-                href="/onboarding"
-                className="rounded-lg bg-indigo-600 px-2.5 py-1 font-bold text-white hover:bg-indigo-500"
-              >
-                Onboard Student
-              </Link>
+              <ButtonHintBubble hint="See a 1-minute tour of how it works">
+                <Link
+                  href="/demo"
+                  className="rounded-lg bg-fuchsia-500/20 px-2.5 py-1 text-fuchsia-300 ring-1 ring-fuchsia-400/30 hover:bg-fuchsia-500/30"
+                >
+                  Walkthrough Demo
+                </Link>
+              </ButtonHintBubble>
+              <ButtonHintBubble hint="Add a new student for the 30-seat pilot">
+                <Link
+                  href="/onboarding"
+                  className="rounded-lg bg-indigo-600 px-2.5 py-1 font-bold text-white hover:bg-indigo-500"
+                >
+                  Onboard Student
+                </Link>
+              </ButtonHintBubble>
             </nav>
           </div>
         </header>
