@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.scholarax.app",
+      "sha256_cert_fingerprints": [
+        "BF:D6:D7:EF:1C:B7:40:AD:7A:28:04:5E:EF:5C:54:B1:3A:47:A4:66:CC:42:20:4B:7E:29:C3:60:52:40:20:EE"
+      ]
+    }
+  }
+]
