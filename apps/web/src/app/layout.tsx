@@ -17,10 +17,60 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Scholara X — CBSE Class 10 Live Tuition",
+  title: "Scholara X — Smart Studies",
   description:
-    "57 chapters. 6 subjects. Real-time CBSE Class 10 tuition, chapter mastery, and exam-ready notes.",
+    "57 chapters. 6 subjects. Zero guesswork. Real-time CBSE Class 10 tuition, chapter mastery, and exam-ready notes.",
 };
+
+function SolarisLogo() {
+  return (
+    <svg
+      width="36"
+      height="36"
+      viewBox="0 0 36 36"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id="sx-ribbon-left" x1="6" y1="8" x2="26" y2="28" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#A855F7" />
+          <stop offset="1" stopColor="#EC4899" />
+        </linearGradient>
+        <linearGradient id="sx-ribbon-right" x1="28" y1="8" x2="8" y2="28" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#34D399" />
+          <stop offset="1" stopColor="#A855F7" />
+        </linearGradient>
+      </defs>
+      <rect
+        x="0.75"
+        y="0.75"
+        width="34.5"
+        height="34.5"
+        rx="12"
+        fill="#181229"
+        stroke="rgba(192,132,252,0.18)"
+        strokeWidth="1.5"
+      />
+      <path
+        d="M9 10L25 26"
+        stroke="url(#sx-ribbon-left)"
+        strokeWidth="3.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M25 10L9 26"
+        stroke="url(#sx-ribbon-right)"
+        strokeWidth="3.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M28 5L29 7.5L31.5 8.5L29 9.5L28 12L27 9.5L24.5 8.5L27 7.5L28 5Z"
+        fill="#34D399"
+      />
+    </svg>
+  );
+}
 
 export default function RootLayout({
   children,
@@ -34,28 +84,46 @@ export default function RootLayout({
     >
       <head>
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#090D16" />
+        <meta name="theme-color" content="#0D0917" />
       </head>
-      <body className="min-h-screen bg-[#090D16] text-slate-100 antialiased">
+      <body className="min-h-screen bg-[#0D0917] text-[#FAF5FF] antialiased">
         <ServiceWorkerRegister />
-        <header className="no-print sticky top-0 z-20 border-b border-white/[0.08] bg-[#090D16]/85 backdrop-blur-xl">
-          <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-            <Link href="/" className="flex items-center gap-2.5 font-extrabold text-white">
-              <span className="rounded-xl bg-gradient-to-br from-[#6366F1] to-[#8B5CF6] px-2.5 py-1 text-xs font-bold text-white">
-                SX
-              </span>
-              <span className="tracking-tight">Scholara X</span>
+        <header className="no-print sticky top-0 z-20 h-16 border-b border-[rgba(192,132,252,0.18)] bg-[#0D0917]/85 backdrop-blur-xl">
+          <div className="mx-auto flex h-full max-w-5xl items-center justify-between px-4">
+            <Link href="/" className="flex items-center gap-2.5">
+              <SolarisLogo />
+              <div className="leading-tight">
+                <span className="block text-sm font-extrabold tracking-tight text-[#FAF5FF]">
+                  Scholara X
+                </span>
+                <span className="block text-[10px] font-semibold text-[#B7ACC9]">
+                  Smart Studies
+                </span>
+              </div>
             </Link>
+
+            <nav className="hidden items-center gap-6 text-xs font-semibold text-[#B7ACC9] md:flex">
+              <Link href="/syllabus" className="hover:text-[#FAF5FF]">
+                Subjects
+              </Link>
+              <Link href="/modules/math-ch04-quadratic-equations" className="hover:text-[#FAF5FF]">
+                Mistake Mirror
+              </Link>
+              <Link href="/digest/sample" className="hover:text-[#FAF5FF]">
+                Parent Digest
+              </Link>
+            </nav>
+
             <div className="flex items-center gap-2">
               <Link
                 href="/login"
-                className="inline-flex h-9 items-center rounded-xl border border-white/[0.08] bg-[#111827] px-3.5 text-xs font-semibold text-slate-200 hover:bg-white/10"
+                className="inline-flex h-9 items-center rounded-xl border border-[rgba(192,132,252,0.18)] bg-[#181229] px-3.5 text-xs font-semibold text-[#FAF5FF] hover:bg-[#22193A]"
               >
-                Login
+                Log in
               </Link>
               <Link
                 href="/onboarding?promo=SCHOLARA27"
-                className="inline-flex h-9 items-center rounded-xl bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-3.5 text-xs font-bold text-white hover:brightness-110"
+                className="inline-flex h-9 items-center rounded-xl bg-gradient-to-r from-[#A855F7] to-[#EC4899] px-3.5 text-xs font-bold text-white hover:brightness-110"
               >
                 Start Free
               </Link>
@@ -63,22 +131,22 @@ export default function RootLayout({
           </div>
         </header>
         <main className="mx-auto max-w-5xl px-4 py-6 pb-24 sm:pb-10">{children}</main>
-        <nav className="no-print fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-white/[0.08] bg-[#090D16]/95 py-2 backdrop-blur-xl sm:hidden">
-          <Link href="/" className="flex flex-col items-center text-[11px] font-semibold text-indigo-400">
+        <nav className="no-print fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-[rgba(192,132,252,0.18)] bg-[#0D0917]/95 py-2 backdrop-blur-xl sm:hidden">
+          <Link href="/" className="flex flex-col items-center text-[11px] font-semibold text-[#A855F7]">
             <span>🏠</span>
             <span>Home</span>
           </Link>
-          <Link href="/syllabus" className="flex flex-col items-center text-[11px] font-semibold text-slate-400">
+          <Link href="/syllabus" className="flex flex-col items-center text-[11px] font-semibold text-[#B7ACC9]">
             <span>📚</span>
-            <span>Chapters</span>
+            <span>Subjects</span>
           </Link>
-          <Link href="/dashboard" className="flex flex-col items-center text-[11px] font-semibold text-slate-400">
+          <Link href="/dashboard" className="flex flex-col items-center text-[11px] font-semibold text-[#B7ACC9]">
             <span>📊</span>
             <span>Progress</span>
           </Link>
-          <Link href="/digest/sample" className="flex flex-col items-center text-[11px] font-semibold text-slate-400">
+          <Link href="/digest/sample" className="flex flex-col items-center text-[11px] font-semibold text-[#B7ACC9]">
             <span>📄</span>
-            <span>Report</span>
+            <span>Digest</span>
           </Link>
         </nav>
       </body>

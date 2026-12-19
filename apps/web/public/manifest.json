@@ -3,8 +3,8 @@
   "short_name": "Scholara X",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#05070B",
-  "theme_color": "#05070B",
+  "background_color": "#0D0917",
+  "theme_color": "#0D0917",
   "icons": [
     {
       "src": "/icons/icon-192.png",

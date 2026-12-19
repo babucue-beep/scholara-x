@@ -1,13 +1,30 @@
 @import "tailwindcss";
 @source "../../packages/sim-engine/src";
 
+:root {
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bg-canvas: #0D0917;
+  --bg-surface: #181229;
+  --bg-elevated: #22193A;
+  --border-subtle: rgba(192, 132, 252, 0.18);
+  --text-primary: #FAF5FF;
+  --text-secondary: #B7ACC9;
+  --brand-primary: #A855F7;
+  --brand-secondary: #EC4899;
+  --brand-accent: #34D399;
+  --status-success: #34D399;
+  --hero-glow-1: rgba(168, 85, 247, 0.30);
+  --hero-glow-2: rgba(236, 72, 153, 0.18);
+  --btn-text: #FFFFFF;
+}
+
 @layer base {
   html,
   body {
-    background-color: #090D16 !important;
-    color: #F8FAFC !important;
+    background-color: #0D0917 !important;
+    color: #FAF5FF !important;
     min-height: 100vh;
-    font-family: var(--font-sans), system-ui, sans-serif;
+    font-family: var(--font-sans), var(--font-display);
   }
 
   code,

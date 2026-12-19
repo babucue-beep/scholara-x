@@ -78,61 +78,69 @@ const STORIES = [
 export default function HomePage() {
   return (
     <div className="space-y-10">
-      {/* 1. Vibrant Hero Banner */}
-      <section className="relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#111827] p-6 sm:p-8">
-        <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-indigo-500/20 blur-3xl" />
+      {/* 1. Solaris Violet Hero Stage */}
+      <section className="relative overflow-hidden rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#181229] p-6 sm:p-8">
+        <div
+          className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full blur-3xl"
+          style={{ background: "var(--hero-glow-1)" }}
+        />
+        <div
+          className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full blur-3xl"
+          style={{ background: "var(--hero-glow-2)" }}
+        />
+
         <div className="relative grid grid-cols-1 items-center gap-8 md:grid-cols-2">
           <div>
-            <span className="inline-flex items-center rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-bold text-[#F59E0B]">
-              2027 CBSE Class 10 Batch
+            <span className="inline-flex items-center rounded-full border border-[#34D399]/30 bg-[#34D399]/10 px-3 py-1 text-xs font-bold text-[#34D399]">
+              2027 CBSE Class 10 Batch • Live Now
             </span>
-            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-              57 chapters. 6 subjects. One unfair advantage.
+            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#FAF5FF] sm:text-4xl">
+              57 chapters. 6 subjects. Zero guesswork.
             </h1>
-            <p className="mt-3 text-sm leading-relaxed text-slate-300">
+            <p className="mt-3 text-sm leading-relaxed text-[#B7ACC9]">
               Real-time tuition with interactive labs, instant feedback on why
               you lost marks, and 1-page exam-ready notes built for your phone.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
                 href="/onboarding?promo=SCHOLARA27"
-                className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-5 text-sm font-bold text-white transition hover:brightness-110"
+                className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#A855F7] to-[#EC4899] px-5 text-sm font-bold text-white transition hover:brightness-110"
               >
                 Start Free Pilot →
               </Link>
               <Link
                 href="/syllabus"
-                className="inline-flex h-11 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.03] px-5 text-sm font-semibold text-slate-200 transition hover:bg-white/10"
+                className="inline-flex h-11 items-center justify-center rounded-xl border border-[rgba(192,132,252,0.18)] bg-[#22193A] px-5 text-sm font-semibold text-[#FAF5FF] transition hover:brightness-110"
               >
                 Explore Chapters
               </Link>
             </div>
           </div>
 
-          {/* Floating UI Preview Card */}
-          <div className="rounded-2xl border border-white/[0.08] bg-[#090D16] p-5 shadow-2xl">
+          {/* Tilted Glassmorphic Board Readiness Preview Card */}
+          <div className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#22193A]/90 p-5 shadow-2xl backdrop-blur-md md:rotate-1">
             <div className="flex items-center justify-between text-xs">
-              <span className="font-mono font-bold text-[#10B981]">
-                BATCH PROGRESS • 82%
+              <span className="font-mono font-bold text-[#34D399]">
+                BOARD READINESS • 82%
               </span>
-              <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-300">
+              <span className="rounded-full bg-[#A855F7]/20 px-2.5 py-0.5 text-[11px] font-semibold text-[#FAF5FF]">
                 Live Lab Ready
               </span>
             </div>
-            <p className="mt-3 text-sm font-bold text-white">
+            <p className="mt-3 text-sm font-bold text-[#FAF5FF]">
               Quadratic Equations (041)
             </p>
-            <p className="mt-1 text-xs text-slate-400">
+            <p className="mt-1 text-xs text-[#B7ACC9]">
               4 Steps to Full Marks: Given → Formula → Working → Final Answer
             </p>
-            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
-              <div className="h-full w-[82%] rounded-full bg-[#10B981]" />
+            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-[#0D0917]">
+              <div className="h-full w-[82%] rounded-full bg-[#34D399]" />
             </div>
-            <div className="mt-4 flex items-center justify-between text-xs text-slate-400">
+            <div className="mt-4 flex items-center justify-between text-xs text-[#B7ACC9]">
               <span>Try Again in 3 Days: 2 traps</span>
               <Link
                 href="/digest/sample"
-                className="font-semibold text-indigo-400 hover:underline"
+                className="font-semibold text-[#34D399] hover:underline"
               >
                 Sample Report →
               </Link>
@@ -147,7 +155,7 @@ export default function HomePage() {
           (stat) => (
             <div
               key={stat}
-              className="rounded-2xl border border-white/[0.08] bg-[#111827] px-4 py-3 text-center text-xs font-bold text-slate-200"
+              className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#181229] px-4 py-3 text-center text-xs font-bold text-[#FAF5FF]"
             >
               {stat}
             </div>
@@ -155,56 +163,15 @@ export default function HomePage() {
         )}
       </section>
 
-      {/* 3. How It Works */}
-      <section className="space-y-3">
-        <h2 className="text-lg font-extrabold tracking-tight text-white">
-          How It Works
-        </h2>
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
-          {[
-            {
-              step: "01",
-              title: "Pick weak chapter",
-              desc: "Filter all 57 NCERT chapters and jump straight into what needs work.",
-            },
-            {
-              step: "02",
-              title: "Learn & quiz live",
-              desc: "Use interactive labs, 10-minute step-marked tests, and photo checks.",
-            },
-            {
-              step: "03",
-              title: "Track Board readiness",
-              desc: "Auto-save missed traps for Friday retry and share 1-page parent reports.",
-            },
-          ].map((item) => (
-            <div
-              key={item.step}
-              className="rounded-2xl border border-white/[0.08] bg-[#111827] p-5"
-            >
-              <span className="font-mono text-xs font-bold text-[#F59E0B]">
-                STEP {item.step}
-              </span>
-              <h3 className="mt-1.5 text-sm font-extrabold text-white">
-                {item.title}
-              </h3>
-              <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                {item.desc}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 4. Subject Bento Grid */}
+      {/* 3. Subject Bento Grid */}
       <section className="space-y-3">
         <div className="flex items-center justify-between">
-          <h2 className="text-lg font-extrabold tracking-tight text-white">
+          <h2 className="text-lg font-extrabold tracking-tight text-[#FAF5FF]">
             All 6 CBSE Subjects
           </h2>
           <Link
             href="/syllabus"
-            className="text-xs font-semibold text-indigo-400 hover:underline"
+            className="text-xs font-semibold text-[#A855F7] hover:underline"
           >
             View all 57 chapters →
           </Link>
@@ -214,27 +181,27 @@ export default function HomePage() {
             <Link
               key={sub.code}
               href={sub.href}
-              className="group rounded-2xl border border-white/[0.08] bg-[#111827] p-4 transition hover:border-indigo-500/40"
+              className="group rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#181229] p-4 transition hover:bg-[#22193A]"
             >
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
                   <span className="text-lg">{sub.icon}</span>
                   <div>
-                    <h3 className="text-sm font-bold text-white group-hover:text-indigo-300">
+                    <h3 className="text-sm font-bold text-[#FAF5FF]">
                       {sub.name}
                     </h3>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-[11px] text-[#B7ACC9]">
                       Code {sub.code} • {sub.chapters} chapters
                     </p>
                   </div>
                 </div>
-                <span className="font-mono text-xs font-bold text-[#10B981]">
+                <span className="font-mono text-xs font-bold text-[#34D399]">
                   {sub.progress}%
                 </span>
               </div>
-              <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
+              <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[#0D0917]">
                 <div
-                  className="h-full rounded-full bg-[#10B981]"
+                  className="h-full rounded-full bg-[#34D399]"
                   style={{ width: `${sub.progress}%` }}
                 />
               </div>
@@ -243,44 +210,44 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Student & Parent Stories */}
+      {/* 4. Student & Parent Stories */}
       <section className="space-y-3">
-        <h2 className="text-lg font-extrabold tracking-tight text-white">
+        <h2 className="text-lg font-extrabold tracking-tight text-[#FAF5FF]">
           Student &amp; Parent Stories
         </h2>
         <div className="flex snap-x gap-4 overflow-x-auto pb-2">
           {STORIES.map((story) => (
             <div
               key={story.name}
-              className="min-w-[280px] flex-1 snap-start rounded-2xl border border-white/[0.08] bg-[#111827] p-5"
+              className="min-w-[280px] flex-1 snap-start rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#181229] p-5"
             >
-              <p className="text-sm font-extrabold text-white">
+              <p className="text-sm font-extrabold text-[#FAF5FF]">
                 &ldquo;{story.hook}&rdquo;
               </p>
-              <p className="mt-2 text-xs leading-relaxed text-slate-300">
+              <p className="mt-2 text-xs leading-relaxed text-[#B7ACC9]">
                 {story.quote}
               </p>
-              <div className="mt-4 border-t border-white/[0.08] pt-3">
-                <p className="text-xs font-bold text-white">{story.name}</p>
-                <p className="text-[11px] text-slate-400">{story.role}</p>
+              <div className="mt-4 border-t border-[rgba(192,132,252,0.18)] pt-3">
+                <p className="text-xs font-bold text-[#FAF5FF]">{story.name}</p>
+                <p className="text-[11px] text-[#B7ACC9]">{story.role}</p>
               </div>
             </div>
           ))}
         </div>
       </section>
 
-      {/* 6. Closing Gradient Banner CTA */}
-      <section className="rounded-2xl border border-white/[0.08] bg-gradient-to-r from-[#6366F1]/20 via-[#111827] to-[#8B5CF6]/20 p-6 text-center sm:p-8">
-        <h2 className="text-2xl font-extrabold tracking-tight text-white">
+      {/* 5. Closing Gradient Banner CTA */}
+      <section className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-gradient-to-r from-[#A855F7]/20 via-[#181229] to-[#EC4899]/20 p-6 text-center sm:p-8">
+        <h2 className="text-2xl font-extrabold tracking-tight text-[#FAF5FF]">
           Walk into Boards calm.
         </h2>
-        <p className="mt-1.5 text-xs text-slate-300">
+        <p className="mt-1.5 text-xs text-[#B7ACC9]">
           30-seat founding pilot for CBSE Class 10 (2026–27).
         </p>
         <div className="mt-5">
           <Link
             href="/onboarding?promo=SCHOLARA27"
-            className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-6 text-sm font-bold text-white transition hover:brightness-110"
+            className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#A855F7] to-[#EC4899] px-6 text-sm font-bold text-white transition hover:brightness-110"
           >
             Join Founding Pilot
           </Link>
