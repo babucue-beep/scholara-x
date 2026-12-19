@@ -25,8 +25,7 @@ export const metadata: Metadata = {
 function SolarisLogo() {
   return (
     <svg
-      width="36"
-      height="36"
+      className="h-11 w-11 shrink-0"
       viewBox="0 0 36 36"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -88,12 +87,12 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-[#0D0917] text-[#FAF5FF] antialiased">
         <ServiceWorkerRegister />
-        <header className="no-print sticky top-0 z-20 h-16 border-b border-[rgba(192,132,252,0.18)] bg-[#0D0917]/85 backdrop-blur-xl">
-          <div className="mx-auto flex h-full max-w-5xl items-center justify-between px-4">
-            <Link href="/" className="flex items-center gap-2.5">
+        <header className="no-print sticky top-0 z-20 h-20 border-b border-[rgba(192,132,252,0.18)] bg-[#0D0917]/85 backdrop-blur-xl">
+          <div className="mx-auto flex h-full w-full max-w-[1440px] items-center justify-between px-5 sm:px-10">
+            <Link href="/" className="flex items-center gap-3">
               <SolarisLogo />
               <div className="leading-tight">
-                <span className="block text-sm font-extrabold tracking-tight text-[#FAF5FF]">
+                <span className="block text-xl font-extrabold tracking-tight text-[#FAF5FF]">
                   Scholara X
                 </span>
                 <span className="block text-[10px] font-semibold text-[#B7ACC9]">
@@ -130,7 +129,7 @@ export default function RootLayout({
             </div>
           </div>
         </header>
-        <main className="mx-auto max-w-5xl px-4 py-6 pb-24 sm:pb-10">{children}</main>
+        <main className="mx-auto w-full max-w-[1440px] px-5 py-6 pb-24 sm:px-10 sm:pb-10">{children}</main>
         <nav className="no-print fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-[rgba(192,132,252,0.18)] bg-[#0D0917]/95 py-2 backdrop-blur-xl sm:hidden">
           <Link href="/" className="flex flex-col items-center text-[11px] font-semibold text-[#A855F7]">
             <span>🏠</span>

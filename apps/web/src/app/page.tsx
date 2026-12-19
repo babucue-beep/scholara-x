@@ -117,8 +117,18 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Tilted Glassmorphic Board Readiness Preview Card */}
-          <div className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#22193A]/90 p-5 shadow-2xl backdrop-blur-md md:rotate-1">
+          {/* Banner 1 Right: Smiling Indian students + Board Readiness Card */}
+          <div className="space-y-4">
+            <div className="relative h-56 w-full overflow-hidden rounded-2xl border border-[rgba(192,132,252,0.18)] sm:h-64">
+              <img
+                src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1000&q=80"
+                alt="Smiling Indian students studying together"
+                className="h-full w-full object-cover object-top"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0D0917]/80 via-transparent to-transparent" />
+            </div>
+
+            <div className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#22193A]/90 p-5 shadow-2xl backdrop-blur-md">
             <div className="flex items-center justify-between text-xs">
               <span className="font-mono font-bold text-[#34D399]">
                 BOARD READINESS • 82%
@@ -144,6 +154,7 @@ export default function HomePage() {
               >
                 Sample Report →
               </Link>
+            </div>
             </div>
           </div>
         </div>
@@ -210,7 +221,46 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Student & Parent Stories */}
+      {/* 4. Banner 2: Parent Peace of Mind */}
+      <section className="overflow-hidden rounded-2xl border border-[rgba(192,132,252,0.18)] bg-[#181229] p-6 sm:p-8">
+        <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2">
+          <div className="relative h-60 w-full overflow-hidden rounded-2xl border border-[rgba(192,132,252,0.18)] sm:h-72">
+            <img
+              src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=900&q=80"
+              alt="Calm, smiling Indian parents"
+              className="h-full w-full object-cover object-top"
+            />
+          </div>
+          <div>
+            <span className="inline-flex items-center rounded-full border border-[#A855F7]/30 bg-[#A855F7]/10 px-3 py-1 text-xs font-bold text-[#A855F7]">
+              Parent Peace of Mind
+            </span>
+            <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#FAF5FF] sm:text-3xl">
+              No more nightly arguments over &apos;Did you finish revision?&apos;
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#B7ACC9]">
+              Get clear Friday progress updates showing which chapters are
+              mastered and which exact steps need a quick 3-day retry.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-2.5">
+              {[
+                "Zero Report-Card Surprises",
+                "72-Hour Comeback Retry",
+                "Printable Friday PDF",
+              ].map((pill) => (
+                <span
+                  key={pill}
+                  className="inline-flex items-center rounded-xl border border-[rgba(192,132,252,0.18)] bg-[#22193A] px-3 py-1.5 text-xs font-semibold text-[#FAF5FF]"
+                >
+                  ✓ {pill}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Student & Parent Stories */}
       <section className="space-y-3">
         <h2 className="text-lg font-extrabold tracking-tight text-[#FAF5FF]">
           Student &amp; Parent Stories
@@ -236,20 +286,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Closing Gradient Banner CTA */}
-      <section className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-gradient-to-r from-[#A855F7]/20 via-[#181229] to-[#EC4899]/20 p-6 text-center sm:p-8">
-        <h2 className="text-2xl font-extrabold tracking-tight text-[#FAF5FF]">
-          Walk into Boards calm.
+      {/* 6. Banner 3: Closing Gradient Banner CTA */}
+      <section className="rounded-2xl border border-[rgba(192,132,252,0.18)] bg-gradient-to-r from-[#A855F7]/30 via-[#181229] to-[#EC4899]/30 p-8 text-center sm:p-10">
+        <h2 className="text-2xl font-extrabold tracking-tight text-[#FAF5FF] sm:text-3xl">
+          Walk into Boards calm and smiling.
         </h2>
-        <p className="mt-1.5 text-xs text-[#B7ACC9]">
+        <p className="mt-2 text-sm text-[#B7ACC9]">
           30-seat founding pilot for CBSE Class 10 (2026–27).
         </p>
-        <div className="mt-5">
+        <div className="mt-6">
           <Link
             href="/onboarding?promo=SCHOLARA27"
             className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#A855F7] to-[#EC4899] px-6 text-sm font-bold text-white transition hover:brightness-110"
           >
-            Join Founding Pilot
+            Join Founding Pilot →
           </Link>
         </div>
       </section>
