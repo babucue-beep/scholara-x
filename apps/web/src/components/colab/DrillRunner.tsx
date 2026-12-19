@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import type { ColabSku } from "@/data/colab-skus";
 import { SnapStepChecker } from "../SnapStepChecker";
+import { CaseStudyTrapTrainer } from "../CaseStudyTrapTrainer";
 
 const RUBRIC_STEPS = ["Given", "Formula", "Working", "Final Answer"] as const;
 
@@ -171,6 +172,17 @@ export function DrillRunner({ sku }: { sku: ColabSku }) {
       <SnapStepChecker
         moduleSlug="math-ch04-quadratic-equations"
         questionId={sku.slug}
+        variant="light"
+      />
+
+      {/* Case-Study Trap Trainer & Assertion-Reason Drill */}
+      <CaseStudyTrapTrainer
+        moduleSlug={
+          sku.slug === "math-041-quadratic-drop"
+            ? "math-ch04-quadratic-equations"
+            : sku.slug
+        }
+        brandChannel="colab"
         variant="light"
       />
 

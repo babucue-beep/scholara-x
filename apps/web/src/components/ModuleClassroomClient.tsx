@@ -12,6 +12,7 @@ import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
 import { SnapStepChecker } from "./SnapStepChecker";
 import { ButtonHintBubble, SIMPLE_COPY } from "./SimpleCopyHint";
+import { CaseStudyTrapTrainer } from "./CaseStudyTrapTrainer";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
   const assets = getModuleAssets(module.id, module.subject);
@@ -84,6 +85,13 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
       <SnapStepChecker
         moduleSlug={module.id}
         questionId={module.questions[0]?.id ?? "q1"}
+        variant="dark"
+      />
+
+      {/* Case-Study Trap Trainer & Assertion-Reason Drill */}
+      <CaseStudyTrapTrainer
+        moduleSlug={module.id}
+        brandChannel="scholara_x"
         variant="dark"
       />
     </div>
