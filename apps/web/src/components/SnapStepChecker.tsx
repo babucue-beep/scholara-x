@@ -106,7 +106,7 @@ export function SnapStepChecker({
           >
             {SIMPLE_COPY.rubricTitle}
           </span>
-          <h3 className="text-sm font-extrabold">Snap-a-Step Answer Check</h3>
+          <h3 className="text-sm font-extrabold">Photo Check for Notebook Steps</h3>
         </div>
 
         <input
@@ -155,7 +155,7 @@ export function SnapStepChecker({
                 onClick={handleQueueRetry}
                 className="rounded-lg bg-amber-500 px-3 py-1 text-xs font-extrabold text-slate-950"
               >
-                {queued ? "✓ Added to 3-Day Retry" : "Add to 3-Day Retry Queue"}
+                {queued ? "✓ Saved to Try Again in 3 Days" : "Save to Try Again in 3 Days"}
               </button>
             )}
           </div>

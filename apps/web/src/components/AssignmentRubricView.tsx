@@ -24,7 +24,7 @@ export function AssignmentRubricView({ questions }: AssignmentRubricViewProps) {
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
       <h3 className="mb-3 text-base font-semibold text-slate-900">
-        Integrated Assignment &amp; CBSE Step-Marking Rubric
+        Practice Questions &amp; Board Answer Steps
       </h3>
 
       <div className="space-y-4">

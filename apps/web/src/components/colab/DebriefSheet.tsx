@@ -39,7 +39,7 @@ export function DebriefSheet({ sku }: { sku: ColabSku }) {
     <div className="space-y-4">
       <div className="rounded-[6px] border border-[#CBD5E1] bg-white p-4">
         <span className="font-mono text-[11px] font-bold uppercase text-[#15803D]">
-          SPRINT DEBRIEF • {sku.subject_code}
+          YOUR PRACTICE RESULT • {sku.subject_code}
         </span>
         <h1 className="mt-1 text-lg font-bold text-[#0B0F17]">{sku.title}</h1>
 
@@ -82,7 +82,7 @@ export function DebriefSheet({ sku }: { sku: ColabSku }) {
           rel="noopener noreferrer"
           className="inline-flex min-h-[46px] items-center justify-center rounded-[6px] border border-[#15803D] bg-[#F0FDF4] px-4 py-2.5 font-mono text-xs font-bold text-[#15803D]"
         >
-          Share 2-for-1 Split on WhatsApp
+          Share 1 Free Seat With a Friend
         </a>
       </div>
 

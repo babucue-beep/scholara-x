@@ -11,6 +11,7 @@ import { getModuleAssets } from "@/lib/module-assets";
 import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
 import { SnapStepChecker } from "./SnapStepChecker";
+import { ButtonHintBubble, SIMPLE_COPY } from "./SimpleCopyHint";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
   const assets = getModuleAssets(module.id, module.subject);
@@ -27,18 +28,22 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
           <h1 className="text-xl font-bold text-white">{module.title}</h1>
         </div>
         <div className="flex flex-wrap gap-2">
-          <a
-            href="#live-audio"
-            className="min-h-[44px] inline-flex items-center rounded-lg border border-indigo-400/30 bg-slate-950 px-3 py-2 text-xs font-semibold text-indigo-300 hover:bg-slate-800"
-          >
-            Join Live Audio/Video (Meet)
-          </a>
-          <Link
-            href={`/exam/${module.id}`}
-            className="min-h-[44px] inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
-          >
-            Start Module Exam
-          </Link>
+          <ButtonHintBubble hint={SIMPLE_COPY.buttonHints.joinLiveClass}>
+            <a
+              href="#live-audio"
+              className="min-h-[44px] inline-flex items-center rounded-lg border border-indigo-400/30 bg-slate-950 px-3 py-2 text-xs font-semibold text-indigo-300 hover:bg-slate-800"
+            >
+              Join Live Class
+            </a>
+          </ButtonHintBubble>
+          <ButtonHintBubble hint={SIMPLE_COPY.buttonHints.startModuleExam}>
+            <Link
+              href={`/exam/${module.id}`}
+              className="min-h-[44px] inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+            >
+              Take Chapter Test
+            </Link>
+          </ButtonHintBubble>
         </div>
       </div>
 

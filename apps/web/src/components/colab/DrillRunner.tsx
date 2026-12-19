@@ -6,7 +6,7 @@ import Link from "next/link";
 import type { ColabSku } from "@/data/colab-skus";
 import { SnapStepChecker } from "../SnapStepChecker";
 
-const RUBRIC_STEPS = ["Given", "Formula", "Substitution", "Unit/Final"] as const;
+const RUBRIC_STEPS = ["Given", "Formula", "Working", "Final Answer"] as const;
 
 const ERROR_TRAPS = [
   {
@@ -100,7 +100,7 @@ export function DrillRunner({ sku }: { sku: ColabSku }) {
       {/* 4-Step CBSE Check-Off */}
       <div className="rounded-[6px] border border-[#CBD5E1] bg-white p-4">
         <p className="font-mono text-xs font-bold uppercase text-slate-500">
-          4-Step CBSE Rubric Check-Off
+          4 Steps to Full Marks
         </p>
         <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {RUBRIC_STEPS.map((step) => {
@@ -128,7 +128,7 @@ export function DrillRunner({ sku }: { sku: ColabSku }) {
       <div className="rounded-[6px] border border-[#CBD5E1] bg-white p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-mono text-xs font-bold uppercase text-[#DC2626]">
-            ErrorTrapBar
+            Common Traps to Watch
           </span>
           <button
             type="button"
@@ -139,7 +139,7 @@ export function DrillRunner({ sku }: { sku: ColabSku }) {
                 : "border-[#D97706] bg-[#FFFBEB] text-[#D97706]"
             }`}
           >
-            {queuedRetry ? "✓ QUEUED 72H RETRY" : "QUEUE 72H RETRY"}
+            {queuedRetry ? "✓ Saved to Try Again in 3 Days" : "Save to Try Again in 3 Days"}
           </button>
         </div>
 

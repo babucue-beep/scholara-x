@@ -16,10 +16,10 @@ interface LiveMistakeMirrorProps {
 }
 
 const TAXONOMY_LABELS: Record<ErrorTaxonomy, string> = {
-  concept_gap: "Concept Gap",
-  sign_error: "Sign Error",
-  unit_mismatch: "Unit Mismatch",
-  time_out: "Time Out",
+  concept_gap: "Wrong rule or formula",
+  sign_error: "Sign flip (+ / −)",
+  unit_mismatch: "Wrong or missing unit",
+  time_out: "Ran out of time",
 };
 
 export function LiveMistakeMirror({
@@ -42,7 +42,7 @@ export function LiveMistakeMirror({
     <section className="rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-sm">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-base font-extrabold text-slate-900">
-          Live Poll &amp; Mistake Mirror
+          Why You Lost Marks
         </h3>
         <span className="rounded-full bg-rose-50 px-3 py-0.5 text-xs font-bold text-rose-700">
           Anonymous Cohort ({totalVotes} votes)

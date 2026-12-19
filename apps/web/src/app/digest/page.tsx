@@ -56,7 +56,7 @@ export default function ParentDigestPage() {
             Scholara X • 1-Page Parent Progress Digest
           </p>
           <h1 className="text-xl font-bold text-slate-900">
-            CBSE Class 10 (2026–27) — Weekly Summary
+            Friday Parent Report (2026–27)
           </h1>
         </div>
         <div className="no-print flex flex-wrap items-center gap-2">

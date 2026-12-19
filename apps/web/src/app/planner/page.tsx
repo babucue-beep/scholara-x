@@ -60,7 +60,7 @@ export default function PlannerPage() {
           📅 2026–27 Academic Roadmap
         </span>
         <h1 className="mt-3 text-2xl font-extrabold sm:text-3xl">
-          Quarterly, Midterm &amp; Pre-Board Planner
+          School Exam Calendar
         </h1>
         <p className="mt-1 text-sm text-cyan-100">
           Track syllabus coverage per exam window and jump into 72-hour

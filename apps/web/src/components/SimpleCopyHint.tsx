@@ -6,19 +6,25 @@ import React, { useId, useState } from "react";
 // 1. SIMPLE ENGLISH COPY MAP (Display labels only — DB keys stay untouched)
 // ============================================================================
 export const SIMPLE_COPY = {
-  hubTitle: "Mission Hub",
-  readinessLabel: "Exam Readiness (done vs. left)",
-  rubricTitle: "Board Answer Steps",
+  hubTitle: "Today's Study Plan",
+  readinessLabel: "Exam Readiness (Done vs. Left)",
+  syllabusTitle: "All 57 Chapters",
+  plannerTitle: "School Exam Calendar",
+  colabFeedTitle: "Quick Chapter Packs",
+  debriefTitle: "Your Practice Result",
+  rubricTitle: "Practice Questions & Board Answer Steps",
   rubricSteps: ["Given", "Formula", "Working", "Final Answer"] as const,
   mistakeMirrorTitle: "Why You Lost Marks",
   retryTitle: "Try Again in 3 Days",
   parentDigestTitle: "Friday Parent Report",
+  snapCheckTitle: "Photo Check for Notebook Steps",
+  errorTrapTitle: "Common Traps to Watch",
   splitSeatCta: "Share 1 Free Seat With a Friend",
   errorLabels: {
     sign_error: "Sign flip (+ / −)",
-    unit_mismatch: "Unit mix-up",
-    concept_gap: "Concept gap",
-    formula_error: "Formula slip",
+    unit_mismatch: "Wrong or missing unit",
+    concept_gap: "Wrong rule or formula",
+    calculation_slip: "Small math slip",
     incomplete_step: "Missing step",
   },
   buttonHints: {

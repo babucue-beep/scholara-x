@@ -72,7 +72,7 @@ export default function HomePage() {
         <div className="mt-5 grid grid-cols-1 items-center gap-5 md:grid-cols-2">
           <div>
             <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
-              Mission Hub
+              Today&apos;s Study Plan
             </h1>
             <p className="mt-1.5 max-w-xl text-sm text-indigo-200">
               Level up Maths, Science, SST, English &amp; IT with interactive labs,

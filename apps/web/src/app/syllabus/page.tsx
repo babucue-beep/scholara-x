@@ -76,7 +76,7 @@ export default function SyllabusPage() {
           📚 CBSE Class 10 • 2026–27 Blueprint
         </span>
         <h1 className="mt-3 text-2xl font-extrabold sm:text-3xl">
-          Full Syllabus Vault
+          All 57 Chapters
         </h1>
         <p className="mt-1 text-sm text-indigo-200">
           Track chapter mastery, board mark weightage, and jump straight into
