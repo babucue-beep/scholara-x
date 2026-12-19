@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { ButtonHintBubble } from "@/components/SimpleCopyHint";
+import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -32,7 +33,12 @@ export default function RootLayout({
       lang="en"
       className={`dark ${plusJakarta.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#05070B" />
+      </head>
       <body className="min-h-screen bg-[#0A0A12] text-slate-100 antialiased">
+        <ServiceWorkerRegister />
         <header className="no-print sticky top-0 z-20 border-b border-white/10 bg-[#0A0A12]/80 backdrop-blur-xl">
           <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
             <Link href="/" className="flex items-center gap-2.5 font-extrabold text-white">
