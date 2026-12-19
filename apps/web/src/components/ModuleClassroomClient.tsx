@@ -10,6 +10,7 @@ import {
 import { getModuleAssets } from "@/lib/module-assets";
 import { LiveMistakeMirror } from "./LiveMistakeMirror";
 import { AssignmentRubricView } from "./AssignmentRubricView";
+import { SnapStepChecker } from "./SnapStepChecker";
 
 export function ModuleClassroomClient({ module }: { module: Module }) {
   const assets = getModuleAssets(module.id, module.subject);
@@ -73,6 +74,13 @@ export function ModuleClassroomClient({ module }: { module: Module }) {
 
       {/* Integrated Assignment & CBSE Step-Marking Rubric */}
       <AssignmentRubricView questions={module.questions} />
+
+      {/* Snap-a-Step Answer Check */}
+      <SnapStepChecker
+        moduleSlug={module.id}
+        questionId={module.questions[0]?.id ?? "q1"}
+        variant="dark"
+      />
     </div>
   );
 }

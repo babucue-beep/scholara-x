@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import type { ColabSku } from "@/data/colab-skus";
+import { SnapStepChecker } from "../SnapStepChecker";
 
 const RUBRIC_STEPS = ["Given", "Formula", "Substitution", "Unit/Final"] as const;
 
@@ -165,6 +166,13 @@ export function DrillRunner({ sku }: { sku: ColabSku }) {
           </p>
         )}
       </div>
+
+      {/* Snap-a-Step Answer Check */}
+      <SnapStepChecker
+        moduleSlug="math-ch04-quadratic-equations"
+        questionId={sku.slug}
+        variant="light"
+      />
 
       {/* Bottom-thumb CTA */}
       <button
