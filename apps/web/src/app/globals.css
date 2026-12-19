@@ -4,7 +4,7 @@
 @layer base {
   html,
   body {
-    background-color: #0A0A12 !important;
+    background-color: #090D16 !important;
     color: #F8FAFC !important;
     min-height: 100vh;
     font-family: var(--font-sans), system-ui, sans-serif;

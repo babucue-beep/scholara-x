@@ -1,187 +1,290 @@
 import Link from "next/link";
-import { PILOT_MODULES } from "@/data/pilot-modules";
-import { SubjectFlipCard } from "@/components/SubjectFlipCard";
-import { ButtonHintBubble } from "@/components/SimpleCopyHint";
 
-const SUBJECT_STYLES: Record<
-  string,
-  { gradient: string; borderBottom: string }
-> = {
-  MATH_041: {
-    gradient: "from-indigo-600 to-violet-600",
-    borderBottom: "border-b-4 border-indigo-800",
+const SUBJECT_BENTO = [
+  {
+    code: "041",
+    name: "Mathematics",
+    chapters: 14,
+    icon: "📐",
+    progress: 78,
+    href: "/modules/math-ch04-quadratic-equations",
   },
-  MATH_241: {
-    gradient: "from-indigo-600 to-violet-600",
-    borderBottom: "border-b-4 border-indigo-800",
+  {
+    code: "086",
+    name: "Science",
+    chapters: 13,
+    icon: "🔬",
+    progress: 64,
+    href: "/modules/sci-ch09-light-reflection-refraction",
   },
-  SCI_086: {
-    gradient: "from-cyan-500 to-emerald-500",
-    borderBottom: "border-b-4 border-emerald-700",
+  {
+    code: "087",
+    name: "Social Science",
+    chapters: 14,
+    icon: "🌍",
+    progress: 52,
+    href: "/modules/sst-ch01-rise-of-nationalism",
   },
-  SST_087: {
-    gradient: "from-amber-500 to-orange-500",
-    borderBottom: "border-b-4 border-orange-700",
+  {
+    code: "184",
+    name: "English",
+    chapters: 6,
+    icon: "✍️",
+    progress: 70,
+    href: "/modules/eng-ch01-letter-to-god",
   },
-  ENG_184: {
-    gradient: "from-rose-500 to-pink-500",
-    borderBottom: "border-b-4 border-rose-700",
+  {
+    code: "006",
+    name: "Tamil",
+    chapters: 5,
+    icon: "📜",
+    progress: 60,
+    href: "/syllabus",
   },
-  LANG_IT: {
-    gradient: "from-fuchsia-600 to-purple-600",
-    borderBottom: "border-b-4 border-purple-800",
+  {
+    code: "402",
+    name: "IT (402)",
+    chapters: 5,
+    icon: "💻",
+    progress: 55,
+    href: "/syllabus",
   },
-};
+];
 
-const DEFAULT_STYLE = {
-  gradient: "from-indigo-600 to-violet-600",
-  borderBottom: "border-b-4 border-indigo-800",
-};
-
-const CORE_SUBJECT_CARDS = [
-  PILOT_MODULES["math-ch04-quadratic-equations"],
-  PILOT_MODULES["sci-ch09-light-reflection-refraction"],
-  PILOT_MODULES["sst-ch01-rise-of-nationalism"],
-  PILOT_MODULES["eng-ch01-letter-to-god"],
-  PILOT_MODULES["it-ch01-digital-documentation"],
-].filter((m): m is NonNullable<typeof m> => Boolean(m));
+const STORIES = [
+  {
+    hook: "No more silly sign-flip mistakes.",
+    quote:
+      "The Quadratic lab showed me why D < 0 has no real roots in 2 minutes. My unit test score jumped from 14/20 to 19/20.",
+    name: "Monica R.",
+    role: "Class 10 Pilot Student · Chennai",
+  },
+  {
+    hook: "Finally, a 1-page report I actually read.",
+    quote:
+      "Every Friday I get a clean summary showing what my daughter practiced and which 2 steps she needs to fix.",
+    name: "Ramesh K.",
+    role: "Parent · Batch 2027",
+  },
+  {
+    hook: "Works smoothly on my budget Android.",
+    quote:
+      "Even when Wi-Fi drops during a chapter test, my answers stay saved and I can finish without starting over.",
+    name: "Aarav S.",
+    role: "Class 10 Pilot Student · Batch 2027",
+  },
+];
 
 export default function HomePage() {
-  const modules = CORE_SUBJECT_CARDS;
-
   return (
-    <div className="space-y-6">
-      {/* Mission Hub Hero Strip */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-violet-950 p-6 text-white shadow-xl">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-amber-500/20 px-3 py-1 text-xs font-extrabold text-amber-300 ring-1 ring-amber-400/30">
-              🔥 7d Streak
-            </span>
-            <span className="rounded-full bg-emerald-500/20 px-3 py-1 font-mono text-xs font-extrabold text-emerald-300 ring-1 ring-emerald-400/30">
-              ⚡ 1,240 XP
-            </span>
-            <span className="rounded-full bg-cyan-500/20 px-3 py-1 text-xs font-extrabold text-cyan-300 ring-1 ring-cyan-400/30">
-              🔴 Live in 18m
-            </span>
-          </div>
-          <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-indigo-200">
-            🎯 2027 Boards
-          </span>
-        </div>
-
-        <div className="mt-5 grid grid-cols-1 items-center gap-5 md:grid-cols-2">
+    <div className="space-y-10">
+      {/* 1. Vibrant Hero Banner */}
+      <section className="relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#111827] p-6 sm:p-8">
+        <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-indigo-500/20 blur-3xl" />
+        <div className="relative grid grid-cols-1 items-center gap-8 md:grid-cols-2">
           <div>
-            <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
-              Today&apos;s Study Plan
-            </h1>
-            <p className="mt-1.5 max-w-xl text-sm text-indigo-200">
-              Practice Maths, Science, SST, English &amp; IT with interactive labs,
-              clear feedback on why you lost marks, and 3-day retry drills.
-            </p>
-            <div className="mt-4 flex flex-wrap gap-3">
-              <ButtonHintBubble hint="Opens your last chapter right where you stopped">
-                <Link
-                  href="/modules/math-ch04-quadratic-equations"
-                  className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border-b-4 border-indigo-800 bg-gradient-to-r from-indigo-500 to-violet-500 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-indigo-500/30 transition hover:brightness-110 active:translate-y-1 active:border-b-0"
-                >
-                  Resume: Quadratic Equations →
-                </Link>
-              </ButtonHintBubble>
-            </div>
-          </div>
-          <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/5 shadow-lg">
-            <img
-              src="/students-hero.jpg"
-              alt="Indian 10th-grade CBSE students in school uniforms studying together"
-              className="h-44 w-full object-cover sm:h-48"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Overall Scholara X Performance Meter + Current Enrols (Green / Orange / Red) */}
-      <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-lg">
-          <div className="flex items-center justify-between gap-2">
-            <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-400">
-                BATCH PROGRESS
-              </span>
-              <h2 className="text-lg font-extrabold text-white">
-                Average Test Score
-              </h2>
-            </div>
-            <span className="rounded-full bg-emerald-500/20 px-3 py-1 font-mono text-sm font-extrabold text-emerald-300 ring-1 ring-emerald-400/30">
-              81.4%
+            <span className="inline-flex items-center rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-bold text-[#F59E0B]">
+              2027 CBSE Class 10 Batch
             </span>
+            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              57 chapters. 6 subjects. One unfair advantage.
+            </h1>
+            <p className="mt-3 text-sm leading-relaxed text-slate-300">
+              Real-time tuition with interactive labs, instant feedback on why
+              you lost marks, and 1-page exam-ready notes built for your phone.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <Link
+                href="/onboarding?promo=SCHOLARA27"
+                className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-5 text-sm font-bold text-white transition hover:brightness-110"
+              >
+                Start Free Pilot →
+              </Link>
+              <Link
+                href="/syllabus"
+                className="inline-flex h-11 items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.03] px-5 text-sm font-semibold text-slate-200 transition hover:bg-white/10"
+              >
+                Explore Chapters
+              </Link>
+            </div>
           </div>
-          <div className="mt-3 h-3 w-full overflow-hidden rounded-full bg-slate-800">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-500"
-              style={{ width: "81.4%" }}
-            />
-          </div>
-          <p className="mt-2 text-xs text-slate-400">
-            Cumulative accuracy across 1,420+ solved questions since batch launch.
-          </p>
-        </div>
 
-        <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5 shadow-lg">
-          <div className="flex items-center justify-between gap-2">
-            <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400">
-                ACTIVE STUDENTS (25)
+          {/* Floating UI Preview Card */}
+          <div className="rounded-2xl border border-white/[0.08] bg-[#090D16] p-5 shadow-2xl">
+            <div className="flex items-center justify-between text-xs">
+              <span className="font-mono font-bold text-[#10B981]">
+                BATCH PROGRESS • 82%
               </span>
-              <h2 className="text-lg font-extrabold text-white">
-                Student Progress Status
-              </h2>
+              <span className="rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-300">
+                Live Lab Ready
+              </span>
             </div>
-            <Link
-              href="/dashboard"
-              className="text-xs font-bold text-indigo-400 hover:underline"
-            >
-              Details →
-            </Link>
-          </div>
-          <div className="mt-3 grid grid-cols-3 gap-2.5">
-            <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-3 text-center">
-              <p className="font-mono text-xl font-extrabold text-emerald-400">18</p>
-              <p className="text-[11px] font-bold text-emerald-200">On Track (≥75%)</p>
+            <p className="mt-3 text-sm font-bold text-white">
+              Quadratic Equations (041)
+            </p>
+            <p className="mt-1 text-xs text-slate-400">
+              4 Steps to Full Marks: Given → Formula → Working → Final Answer
+            </p>
+            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
+              <div className="h-full w-[82%] rounded-full bg-[#10B981]" />
             </div>
-            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-3 text-center">
-              <p className="font-mono text-xl font-extrabold text-amber-400">5</p>
-              <p className="text-[11px] font-bold text-amber-200">Catch-Up (50–74%)</p>
-            </div>
-            <div className="rounded-2xl border border-rose-500/30 bg-rose-500/10 p-3 text-center">
-              <p className="font-mono text-xl font-extrabold text-rose-400">2</p>
-              <p className="text-[11px] font-bold text-rose-200">At Risk (&lt;50%)</p>
+            <div className="mt-4 flex items-center justify-between text-xs text-slate-400">
+              <span>Try Again in 3 Days: 2 traps</span>
+              <Link
+                href="/digest/sample"
+                className="font-semibold text-indigo-400 hover:underline"
+              >
+                Sample Report →
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Bento Grid of Spinning Subject Cards */}
-      <section className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {modules.map((mod, idx) => {
-          const style = SUBJECT_STYLES[mod.subject] ?? DEFAULT_STYLE;
-          const masteryPct = idx === 0 ? 78 : idx === 1 ? 64 : 45 + (idx % 5) * 8;
-          return (
-            <SubjectFlipCard
-              key={mod.id}
-              id={mod.id}
-              subject={mod.subject}
-              chapterNumber={mod.chapterNumber}
-              title={mod.title}
-              lessonsCount={mod.lessons.length}
-              questionsCount={mod.questions.length}
-              masteryPct={masteryPct}
-              gradient={style.gradient}
-              borderBottom={style.borderBottom}
-              ringColor="#ffffff"
-            />
-          );
-        })}
+      {/* 2. Stats Banner Strip */}
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {["57 Chapters", "6 Subjects", "Live Sessions", "Mobile-First"].map(
+          (stat) => (
+            <div
+              key={stat}
+              className="rounded-2xl border border-white/[0.08] bg-[#111827] px-4 py-3 text-center text-xs font-bold text-slate-200"
+            >
+              {stat}
+            </div>
+          )
+        )}
+      </section>
+
+      {/* 3. How It Works */}
+      <section className="space-y-3">
+        <h2 className="text-lg font-extrabold tracking-tight text-white">
+          How It Works
+        </h2>
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
+          {[
+            {
+              step: "01",
+              title: "Pick weak chapter",
+              desc: "Filter all 57 NCERT chapters and jump straight into what needs work.",
+            },
+            {
+              step: "02",
+              title: "Learn & quiz live",
+              desc: "Use interactive labs, 10-minute step-marked tests, and photo checks.",
+            },
+            {
+              step: "03",
+              title: "Track Board readiness",
+              desc: "Auto-save missed traps for Friday retry and share 1-page parent reports.",
+            },
+          ].map((item) => (
+            <div
+              key={item.step}
+              className="rounded-2xl border border-white/[0.08] bg-[#111827] p-5"
+            >
+              <span className="font-mono text-xs font-bold text-[#F59E0B]">
+                STEP {item.step}
+              </span>
+              <h3 className="mt-1.5 text-sm font-extrabold text-white">
+                {item.title}
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-400">
+                {item.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 4. Subject Bento Grid */}
+      <section className="space-y-3">
+        <div className="flex items-center justify-between">
+          <h2 className="text-lg font-extrabold tracking-tight text-white">
+            All 6 CBSE Subjects
+          </h2>
+          <Link
+            href="/syllabus"
+            className="text-xs font-semibold text-indigo-400 hover:underline"
+          >
+            View all 57 chapters →
+          </Link>
+        </div>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {SUBJECT_BENTO.map((sub) => (
+            <Link
+              key={sub.code}
+              href={sub.href}
+              className="group rounded-2xl border border-white/[0.08] bg-[#111827] p-4 transition hover:border-indigo-500/40"
+            >
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <span className="text-lg">{sub.icon}</span>
+                  <div>
+                    <h3 className="text-sm font-bold text-white group-hover:text-indigo-300">
+                      {sub.name}
+                    </h3>
+                    <p className="text-[11px] text-slate-400">
+                      Code {sub.code} • {sub.chapters} chapters
+                    </p>
+                  </div>
+                </div>
+                <span className="font-mono text-xs font-bold text-[#10B981]">
+                  {sub.progress}%
+                </span>
+              </div>
+              <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
+                <div
+                  className="h-full rounded-full bg-[#10B981]"
+                  style={{ width: `${sub.progress}%` }}
+                />
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* 5. Student & Parent Stories */}
+      <section className="space-y-3">
+        <h2 className="text-lg font-extrabold tracking-tight text-white">
+          Student &amp; Parent Stories
+        </h2>
+        <div className="flex snap-x gap-4 overflow-x-auto pb-2">
+          {STORIES.map((story) => (
+            <div
+              key={story.name}
+              className="min-w-[280px] flex-1 snap-start rounded-2xl border border-white/[0.08] bg-[#111827] p-5"
+            >
+              <p className="text-sm font-extrabold text-white">
+                &ldquo;{story.hook}&rdquo;
+              </p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-300">
+                {story.quote}
+              </p>
+              <div className="mt-4 border-t border-white/[0.08] pt-3">
+                <p className="text-xs font-bold text-white">{story.name}</p>
+                <p className="text-[11px] text-slate-400">{story.role}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 6. Closing Gradient Banner CTA */}
+      <section className="rounded-2xl border border-white/[0.08] bg-gradient-to-r from-[#6366F1]/20 via-[#111827] to-[#8B5CF6]/20 p-6 text-center sm:p-8">
+        <h2 className="text-2xl font-extrabold tracking-tight text-white">
+          Walk into Boards calm.
+        </h2>
+        <p className="mt-1.5 text-xs text-slate-300">
+          30-seat founding pilot for CBSE Class 10 (2026–27).
+        </p>
+        <div className="mt-5">
+          <Link
+            href="/onboarding?promo=SCHOLARA27"
+            className="inline-flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-6 text-sm font-bold text-white transition hover:brightness-110"
+          >
+            Join Founding Pilot
+          </Link>
+        </div>
       </section>
     </div>
   );
